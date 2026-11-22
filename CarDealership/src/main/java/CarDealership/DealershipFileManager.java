@@ -26,8 +26,9 @@ public class DealershipFileManager {
                 String color = brokenUpRow[5];
                 int odometer = Integer.parseInt(brokenUpRow[6]);
                 BigDecimal price = new BigDecimal(brokenUpRow[7]);
+                String status = brokenUpRow[8];
 
-                Vehicle vehicle = new Vehicle(vin, year, make, model, vehicleType, color, odometer, price);
+                Vehicle vehicle = new Vehicle(vin, year, make, model, vehicleType, color, odometer, price, status);
 
                 inventory.add(vehicle);
             }
@@ -47,7 +48,7 @@ public class DealershipFileManager {
                      new BufferedWriter(new FileWriter(filePath, true))) {
 
             String line = String.format(
-                    "%d|%d|%s|%s|%s|%s|%d|%.2f",
+                    "%d|%d|%s|%s|%s|%s|%d|%.2f|%s",
                     vehicle.getVin(),
                     vehicle.getYear(),
                     vehicle.getMake(),
@@ -55,7 +56,8 @@ public class DealershipFileManager {
                     vehicle.getVehicleType(),
                     vehicle.getColor(),
                     vehicle.getOdometer(),
-                    vehicle.getPrice()
+                    vehicle.getPrice(),
+                    vehicle.getStatus()
             );
 
             bufferedWriter.newLine();
@@ -84,7 +86,8 @@ public class DealershipFileManager {
                         vehicle.getVehicleType() + "|" +
                         vehicle.getColor() + "|" +
                         vehicle.getOdometer() + "|" +
-                        vehicle.getPrice().toPlainString()
+                        vehicle.getPrice() + "|" +
+                        vehicle.getStatus()
                 );
             }
 

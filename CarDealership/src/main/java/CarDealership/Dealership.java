@@ -44,6 +44,76 @@ public class Dealership {
         this.phone = phone;
     }
 
+    public List<Vehicle> getAvailableVehicles() {
+        List<Vehicle> availableVehicles = new ArrayList<>();
+        for (Vehicle vehicle : inventory) {
+            if ("Available".equalsIgnoreCase(vehicle.getStatus())) {
+                availableVehicles.add(vehicle);
+            }
+        }
+        return availableVehicles;
+    }
+
+    public List<Vehicle> getVehiclesByPrice(BigDecimal min, BigDecimal max) {
+        List<Vehicle> matchingVehicles = new ArrayList<>();
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getPrice().compareTo(min) >= 0 && vehicle.getPrice().compareTo(max) <= 0) {
+                matchingVehicles.add(vehicle);
+            }
+        }
+        return matchingVehicles;
+    }
+
+    public List<Vehicle> getVehiclesByMakeModel(String make, String model) {
+        List<Vehicle> matchingVehicles = new ArrayList<>();
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getMake().equalsIgnoreCase(make) && vehicle.getModel().equalsIgnoreCase(model)) {
+                matchingVehicles.add(vehicle);
+            }
+        }
+        return matchingVehicles;
+    }
+
+    public List<Vehicle> getVehiclesByYear(int min, int max) {
+        List<Vehicle> matchingVehicles = new ArrayList<>();
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getYear() >= min && vehicle.getYear() <= max) {
+                matchingVehicles.add(vehicle);
+            }
+        }
+        return matchingVehicles;
+    }
+
+    public List<Vehicle> getVehiclesByColor(String color) {
+        List<Vehicle> matchingVehicles = new ArrayList<>();
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getColor().equalsIgnoreCase(color)) {
+                matchingVehicles.add(vehicle);
+            }
+        }
+        return matchingVehicles;
+    }
+
+    public List<Vehicle> getVehiclesByMileage(int min, int max) {
+        List<Vehicle> matchingVehicles = new ArrayList<>();
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getOdometer() >= min && vehicle.getOdometer() <= max) {
+                matchingVehicles.add(vehicle);
+            }
+        }
+        return matchingVehicles;
+    }
+
+    public List<Vehicle> getVehiclesByType(String vehicleType) {
+        List<Vehicle> matchingVehicles = new ArrayList<>();
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getVehicleType().equalsIgnoreCase(vehicleType)) {
+                matchingVehicles.add(vehicle);
+            }
+        }
+        return matchingVehicles;
+    }
+
     public void addVehicle() {
         Scanner scanner = new Scanner(System.in);
 
@@ -65,8 +135,9 @@ public class Dealership {
         scanner.nextLine();
         System.out.println("Price?");
         BigDecimal price = scanner.nextBigDecimal();
+        String status = "Available";
 
-        Vehicle vehicle = new Vehicle(vin, year, make, model, vehicleType, color, odometer, price);
+        Vehicle vehicle = new Vehicle(vin, year, make, model, vehicleType, color, odometer, price, status);
 
         inventory.add(vehicle);
         DealershipFileManager.writeVehicle(vehicle);
@@ -104,5 +175,19 @@ public class Dealership {
                     vehicle.getPrice()
             );
         }
+    }
+
+    public Vehicle getVehicleByVin(int vin) {
+        for (Vehicle vehicle : getAvailableVehicles()) {
+            if (vehicle.getVin() == vin) {
+                return vehicle;
+            }
+        }
+        return null;
+    }
+
+    public void markVehicleSold(Vehicle vehicle) {
+        vehicle.setStatus("Sold");
+        DealershipFileManager.saveVehicles(inventory);
     }
 }

@@ -11,8 +11,9 @@ public class Vehicle {
     private String color;
     private int odometer;
     private BigDecimal price;
+    private String status;
 
-    public Vehicle(int vin, int year, String make, String model, String vehicleType, String color, int odometer, BigDecimal price) {
+    public Vehicle(int vin, int year, String make, String model, String vehicleType, String color, int odometer, BigDecimal price, String status) {
         this.vin = vin;
         this.year = year;
         this.make = make;
@@ -21,6 +22,7 @@ public class Vehicle {
         this.color = color;
         this.odometer = odometer;
         this.price = price;
+        this.status = status;
     }
 
     public int getVin() {
@@ -85,5 +87,13 @@ public class Vehicle {
 
     public void setPrice(BigDecimal price) {
         this.price = price;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
     }
 }
