@@ -5,7 +5,14 @@ import CheckpointFoodHall.Menu.MenuItem;
 import CheckpointFoodHall.Models.OrderItem;
 import CheckpointFoodHall.Models.CustomizationGroup;
 import CheckpointFoodHall.Models.CustomizationOption;
+import CheckpointFoodHall.Models.Order;
+import CheckpointFoodHall.Models.Receipt;
+import CheckpointFoodHall.Services.CheckoutService;
+import CheckpointFoodHall.Services.ReceiptPrinter;
+import CheckpointFoodHall.Services.ReceiptFileManager;
 
+import java.io.IOException;
+import java.nio.file.Path;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -17,7 +24,11 @@ public class CraftingTableUI {
 
     private Scanner scanner;
     private CraftingTableMenu menu;
-    private List<OrderItem> loadout = new ArrayList<>();
+    private final Order order = new Order();
+    private final List<OrderItem> loadout = order.getItems();
+    private final CheckoutService checkoutService = new CheckoutService();
+    private final ReceiptPrinter receiptPrinter = new ReceiptPrinter();
+    private final ReceiptFileManager receiptFileManager = new ReceiptFileManager();
 
     public CraftingTableUI(Scanner scanner, CraftingTableMenu menu) {
         this.scanner = scanner;
@@ -41,6 +52,7 @@ public class CraftingTableUI {
             System.out.println("3. Desserts");
             System.out.println("4. View Full Menu");
             System.out.println("5. View Loadout");
+            System.out.println("6. Checkout");
             System.out.println("0. Return to Checkpoint");
 
             int choice = readInt("\nChoose an option: ");
@@ -65,6 +77,10 @@ public class CraftingTableUI {
 
                 case 5:
                     displayLoadout();
+                    break;
+
+                case 6:
+                    checkout();
                     break;
 
                 case 0:
@@ -276,8 +292,6 @@ public class CraftingTableUI {
                 return;
             }
 
-            BigDecimal total = BigDecimal.ZERO;
-
             for (int i = 0; i < loadout.size(); i++) {
 
                 OrderItem item = loadout.get(i);
@@ -300,11 +314,10 @@ public class CraftingTableUI {
 
                 System.out.println("Subtotal: $" + item.getSubtotal());
 
-                total = total.add(item.getSubtotal());
             }
 
             System.out.println("\n----------------------------------");
-            System.out.println("ORDER SUBTOTAL: $" + total);
+            System.out.println("ORDER SUBTOTAL: $" + order.getTotal());
             System.out.println("==================================");
 
             System.out.println("1. Increase Quantity");
@@ -542,6 +555,99 @@ public class CraftingTableUI {
 
             } catch (NumberFormatException e) {
                 System.out.println("Please enter a valid number.");
+            }
+        }
+    }
+
+    private void checkout() {
+
+        if (!checkoutService.canCheckout(order)) {
+
+            System.out.println(
+                    "\nYour Loadout is empty. Add items before checking out."
+            );
+
+            return;
+        }
+
+        System.out.println("\n========================================");
+        System.out.println("            CHECKPOINT CHECKOUT");
+        System.out.println("========================================");
+
+        for (OrderItem item : order.getItems()) {
+
+            System.out.println(
+                    item.getQuantity() + " x "
+                            + item.getMenuItem().getName()
+                            + " - $" + item.getSubtotal()
+            );
+
+            for (Map.Entry<String, List<CustomizationOption>> entry
+                    : item.getSelectedCustomizations().entrySet()) {
+
+                System.out.println("   " + entry.getKey() + ":");
+
+                for (CustomizationOption option : entry.getValue()) {
+                    System.out.println("     - " + option.getName());
+                }
+            }
+        }
+
+        System.out.println("----------------------------------------");
+
+        System.out.println("Total Items: " + order.getTotalQuantity());
+        System.out.println("ORDER TOTAL: $" + order.getTotal());
+
+        System.out.println("----------------------------------------");
+
+        while (true) {
+
+            System.out.println("1. Confirm Order");
+            System.out.println("0. Return to Restaurant Menu");
+
+            int choice = readInt("\nChoose an option: ");
+
+            switch (choice) {
+
+                case 1:
+
+                    Receipt receipt = checkoutService.completeOrder(
+                            "The Crafting Table", order
+                    );
+
+                    receiptPrinter.printReceipt(receipt);
+
+                    try {
+
+                        Path savedReceipt =
+                                receiptFileManager.saveReceipt(receipt);
+
+                        System.out.println(
+                                "\nReceipt saved to: "
+                                        + savedReceipt.toAbsolutePath()
+                        );
+
+                    } catch (IOException e) {
+
+                        System.out.println(
+                                "\nOrder completed, but the receipt could not be saved."
+                        );
+
+                        System.out.println("Error: " + e.getMessage());
+                    }
+
+                    System.out.println("\nYour order has been completed!");
+
+                    return;
+                case 0:
+
+                    System.out.println("\nCheckout cancelled.");
+
+                    return;
+
+                default:
+
+                    System.out.println("Invalid selection.");
             }
         }
     }
