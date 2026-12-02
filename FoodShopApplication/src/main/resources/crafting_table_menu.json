@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "restaurant": {
+    "id": "the_crafting_table",
+    "name": "The Crafting Table",
+    "currency": "USD"
+  },
+  "menuItems": [
+    {
+      "id": "netherite_steak",
+      "name": "Netherite Steak",
+      "description": "Grilled steak with a dark peppercorn crust and roasted garlic butter.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 19.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "doneness",
+          "name": "Doneness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "rare",
+              "name": "Rare",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium_rare",
+              "name": "Medium Rare",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium_well",
+              "name": "Medium Well",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "well_done",
+              "name": "Well Done",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_steak",
+              "name": "Extra Steak",
+              "priceAdjustment": 6.0
+            },
+            {
+              "id": "extra_garlic_butter",
+              "name": "Extra Garlic Butter",
+              "priceAdjustment": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blaze_grilled_chicken",
+      "name": "Blaze-Grilled Chicken",
+      "description": "Smoky chili-glazed chicken grilled to perfection.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 14.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "heat_level",
+          "name": "Heat Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "mild",
+              "name": "Mild",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "blazing",
+              "name": "Blazing",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_chicken",
+              "name": "Extra Chicken",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "extra_glaze",
+              "name": "Extra Blaze Glaze",
+              "priceAdjustment": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guardians_catch",
+      "name": "Guardian's Catch",
+      "description": "Herb-crusted salmon served with lemon butter.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 16.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "seasoning",
+          "name": "Seasoning",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "herb_crust",
+              "name": "Herb Crust",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "blackened",
+              "name": "Blackened",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "lemon_pepper",
+              "name": "Lemon Pepper",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_salmon",
+              "name": "Extra Salmon",
+              "priceAdjustment": 5.0
+            },
+            {
+              "id": "extra_lemon_butter",
+              "name": "Extra Lemon Butter",
+              "priceAdjustment": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "village_hearth_pot_pie",
+      "name": "Village Hearth Pot Pie",
+      "description": "A hearty pot pie filled with chicken, mushrooms, and vegetables.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 13.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "crust",
+          "name": "Crust",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "classic",
+              "name": "Classic Crust",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_flaky",
+              "name": "Extra Flaky Crust",
+              "priceAdjustment": 1.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_filling",
+              "name": "Extra Filling",
+              "priceAdjustment": 2.5
+            },
+            {
+              "id": "extra_gravy",
+              "name": "Extra Gravy",
+              "priceAdjustment": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crispy_creeper_cubes",
+      "name": "Crispy Creeper Cubes",
+      "description": "Crispy diced potatoes with green herb seasoning and garlic dip.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "mooshroom_caps",
+      "name": "Mooshroom Caps",
+      "description": "Stuffed mushrooms with garlic, herbs, and melted cheese.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 6.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "golden_carrot_medley",
+      "name": "Golden Carrot Medley",
+      "description": "Honey-roasted carrots finished with a hint of cinnamon.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 4.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "village_bakers_bread",
+      "name": "Village Baker's Bread",
+      "description": "Warm garlic-herb bread, fresh from the village oven.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 3.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "enchanted_golden_apple_pie",
+      "name": "Enchanted Golden Apple Pie",
+      "description": "Warm cinnamon apple pie with golden caramel glaze and vanilla ice cream.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "DESSERT",
+      "basePrice": 8.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "dragon_egg_lava_cake",
+      "name": "Dragon Egg Lava Cake",
+      "description": "Dark chocolate lava cake with a molten center and raspberry sauce.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "DESSERT",
+      "basePrice": 8.99,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "chorus_fruit_cheesecake",
+      "name": "Chorus Fruit Cheesecake",
+      "description": "Vanilla cheesecake with a blackberry and blueberry swirl.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "DESSERT",
+      "basePrice": 7.99,
+      "available": true,
+      "customizations": []
+    }
+  ]
+}
