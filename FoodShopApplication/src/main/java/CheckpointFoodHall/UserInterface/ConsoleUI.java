@@ -1,4 +1,4 @@
-package CheckpointFoodHall;
+package CheckpointFoodHall.UserInterface;
 
 import CheckpointFoodHall.TheCraftingTable.CraftingTableUI;
 
