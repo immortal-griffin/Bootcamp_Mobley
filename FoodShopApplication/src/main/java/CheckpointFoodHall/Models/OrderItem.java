@@ -3,7 +3,6 @@ package CheckpointFoodHall.Models;
 import CheckpointFoodHall.Menu.MenuItem;
 
 import java.math.BigDecimal;
-import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -41,6 +40,11 @@ public class OrderItem {
 
     public Map<String, List<CustomizationOption>> getSelectedCustomizations() {
         return selectedCustomizations;
+    }
+
+    public void setSelectedCustomizations(
+            Map<String, List<CustomizationOption>> selectedCustomizations) {
+        this.selectedCustomizations = selectedCustomizations;
     }
 
     public BigDecimal getUnitPrice() {
@@ -83,10 +87,13 @@ public class OrderItem {
                 return false;
             }
 
-            for (int i = 0; i < currentOptions.size(); i++) {
+            for (CustomizationOption currentOption : currentOptions) {
 
-                if (!currentOptions.get(i).getName()
-                        .equals(otherOptions.get(i).getName())) {
+                boolean matchFound = otherOptions.stream()
+                        .anyMatch(option ->
+                                option.getId().equals(currentOption.getId()));
+
+                if (!matchFound) {
                     return false;
                 }
             }

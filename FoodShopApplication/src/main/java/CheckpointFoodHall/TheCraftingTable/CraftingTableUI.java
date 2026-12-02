@@ -267,42 +267,239 @@ public class CraftingTableUI {
 
     private void displayLoadout() {
 
-        System.out.println("\n========== YOUR LOADOUT ==========");
+        while (true) {
 
-        if (loadout.isEmpty()) {
-            System.out.println("Your Loadout is currently empty.");
+            System.out.println("\n========== YOUR LOADOUT ==========");
+
+            if (loadout.isEmpty()) {
+                System.out.println("Your Loadout is currently empty.");
+                return;
+            }
+
+            BigDecimal total = BigDecimal.ZERO;
+
+            for (int i = 0; i < loadout.size(); i++) {
+
+                OrderItem item = loadout.get(i);
+
+                System.out.println("\n" + (i + 1) + ". "
+                        + item.getMenuItem().getName());
+
+                System.out.println("Quantity: " + item.getQuantity());
+                System.out.println("Unit Price: $" + item.getUnitPrice());
+
+                for (Map.Entry<String, List<CustomizationOption>> entry
+                        : item.getSelectedCustomizations().entrySet()) {
+
+                    System.out.println("  " + entry.getKey() + ":");
+
+                    for (CustomizationOption option : entry.getValue()) {
+                        System.out.println("    - " + option.getName());
+                    }
+                }
+
+                System.out.println("Subtotal: $" + item.getSubtotal());
+
+                total = total.add(item.getSubtotal());
+            }
+
+            System.out.println("\n----------------------------------");
+            System.out.println("ORDER SUBTOTAL: $" + total);
+            System.out.println("==================================");
+
+            System.out.println("1. Increase Quantity");
+            System.out.println("2. Decrease Quantity");
+            System.out.println("3. Edit Customizations");
+            System.out.println("4. Remove Item");
+            System.out.println("0. Return to Restaurant Menu");
+
+            int choice = readInt("\nChoose an option: ");
+
+            switch (choice) {
+
+                case 1:
+                    increaseQuantity();
+                    break;
+
+                case 2:
+                    decreaseQuantity();
+                    break;
+
+                case 3:
+                    editCustomizations();
+                    break;
+
+                case 4:
+                    removeFromLoadout();
+                    break;
+
+                case 0:
+                    return;
+
+                default:
+                    System.out.println("Invalid selection.");
+                    break;
+            }
+        }
+    }
+
+    private OrderItem selectLoadoutItem() {
+
+        System.out.println("\n========== SELECT AN ITEM ==========");
+
+        for (int i = 0; i < loadout.size(); i++) {
+
+            OrderItem item = loadout.get(i);
+
+            System.out.println((i + 1) + ". "
+                    + item.getMenuItem().getName()
+                    + " (Quantity: " + item.getQuantity()
+                    + ", Subtotal: $" + item.getSubtotal() + ")");
+
+            for (List<CustomizationOption> options
+                    : item.getSelectedCustomizations().values()) {
+
+                for (CustomizationOption option : options) {
+                    System.out.println("   - " + option.getName());
+                }
+            }
+        }
+
+        System.out.println("0. Cancel");
+
+        while (true) {
+
+            int choice = readInt("\nSelect an item: ");
+
+            if (choice == 0) {
+                return null;
+            }
+
+            if (choice >= 1 && choice <= loadout.size()) {
+                return loadout.get(choice - 1);
+            }
+
+            System.out.println("Invalid selection.");
+        }
+    }
+
+    private void increaseQuantity() {
+
+        OrderItem item = selectLoadoutItem();
+
+        if (item == null) {
             return;
         }
 
-        BigDecimal total = BigDecimal.ZERO;
+        item.setQuantity(item.getQuantity() + 1);
 
-        for (OrderItem item : loadout) {
+        System.out.println("\nQuantity increased for "
+                + item.getMenuItem().getName() + ".");
+    }
 
-            System.out.println("\n" + item.getMenuItem().getName());
-            System.out.println("Quantity: " + item.getQuantity());
+    private void decreaseQuantity() {
 
-            System.out.println(
-                    "Unit Price: $" + item.getUnitPrice()
-            );
+        OrderItem item = selectLoadoutItem();
 
-            for (Map.Entry<String, List<CustomizationOption>> entry
-                    : item.getSelectedCustomizations().entrySet()) {
-
-                System.out.println("  " + entry.getKey() + ":");
-
-                for (CustomizationOption option : entry.getValue()) {
-                    System.out.println("    - " + option.getName());
-                }
-            }
-
-            System.out.println("Subtotal: $" + item.getSubtotal());
-
-            total = total.add(item.getSubtotal());
+        if (item == null) {
+            return;
         }
 
-        System.out.println("\n----------------------------------");
-        System.out.println("ORDER SUBTOTAL: $" + total);
-        System.out.println("==================================");
+        if (item.getQuantity() <= 1) {
+
+            loadout.remove(item);
+
+            System.out.println("\n"
+                    + item.getMenuItem().getName()
+                    + " removed from your Loadout.");
+
+        } else {
+
+            item.setQuantity(item.getQuantity() - 1);
+
+            System.out.println("\nQuantity decreased for "
+                    + item.getMenuItem().getName() + ".");
+        }
+    }
+
+    private void editCustomizations() {
+
+        OrderItem item = selectLoadoutItem();
+
+        if (item == null) {
+            return;
+        }
+
+        List<CustomizationGroup> groups =
+                item.getMenuItem().getCustomizations();
+
+        if (groups == null || groups.isEmpty()) {
+
+            System.out.println(
+                    "\nThis item has no available customizations.");
+
+            return;
+        }
+
+        Map<String, List<CustomizationOption>> newCustomizations =
+                customizeItem(item.getMenuItem());
+
+        item.setSelectedCustomizations(newCustomizations);
+
+        for (OrderItem otherItem : loadout) {
+
+            if (otherItem == item) {
+                continue;
+            }
+
+            boolean sameMenuItem = otherItem.getMenuItem().getId()
+                    .equals(item.getMenuItem().getId());
+
+            if (sameMenuItem
+                    && otherItem.hasSameCustomizations(newCustomizations)) {
+
+                otherItem.setQuantity(
+                        otherItem.getQuantity() + item.getQuantity());
+
+                loadout.remove(item);
+
+                System.out.println(
+                        "\nMatching items combined in your Loadout!");
+
+                return;
+            }
+        }
+
+        System.out.println("\nCustomizations successfully updated!");
+    }
+
+    private void removeFromLoadout() {
+
+        OrderItem item = selectLoadoutItem();
+
+        if (item == null) {
+            return;
+        }
+
+        System.out.println("\nRemove "
+                + item.getQuantity() + " x "
+                + item.getMenuItem().getName() + "?");
+
+        System.out.println("1. Confirm");
+        System.out.println("0. Cancel");
+
+        int choice = readInt("Your selection: ");
+
+        if (choice == 1) {
+
+            loadout.remove(item);
+
+            System.out.println("\nItem removed from your Loadout.");
+
+        } else {
+
+            System.out.println("\nRemoval cancelled.");
+        }
     }
 
     private void displayFullMenu() {
