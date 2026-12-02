@@ -1,5 +1,6 @@
 package CheckpointFoodHall.UserInterface;
 
+import CheckpointFoodHall.Models.CraftingTableMenu;
 import CheckpointFoodHall.TheCraftingTable.CraftingTableUI;
 
 import java.util.Scanner;
@@ -7,6 +8,11 @@ import java.util.Scanner;
 public class ConsoleUI {
 
     private Scanner scanner = new Scanner(System.in);
+    private CraftingTableMenu menu;
+
+    public ConsoleUI(CraftingTableMenu menu) {
+        this.menu = menu;
+    }
 
     public void start() {
 
@@ -26,7 +32,8 @@ public class ConsoleUI {
             switch (choice) {
 
                 case 1:
-                    CraftingTableUI craftingTable = new CraftingTableUI(scanner);
+                    CraftingTableUI craftingTable =
+                            new CraftingTableUI(scanner, menu);
                     craftingTable.start();
                     break;
 
@@ -62,6 +69,7 @@ public class ConsoleUI {
 
     private void displayMainMenu() {
 
+        System.out.println("\nNow serving: The Crafting Table");
         System.out.println("\nAvailable Restaurants:");
 
         System.out.println("1. The Crafting Table");

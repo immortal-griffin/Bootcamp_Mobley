@@ -1,13 +1,23 @@
 package CheckpointFoodHall.TheCraftingTable;
 
+import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.Menu.MenuItem;
+import CheckpointFoodHall.Models.OrderItem;
+
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 
 public class CraftingTableUI {
 
     private Scanner scanner;
+    private CraftingTableMenu menu;
+    private List<OrderItem> loadout = new ArrayList<>();
 
-    public CraftingTableUI(Scanner scanner) {
+    public CraftingTableUI(Scanner scanner, CraftingTableMenu menu) {
         this.scanner = scanner;
+        this.menu = menu;
     }
 
     public void start() {
@@ -44,7 +54,7 @@ public class CraftingTableUI {
                     break;
 
                 case 5:
-                    System.out.println("\nYour Loadout is currently empty.");
+                    displayLoadout();
                     break;
 
                 case 0:
@@ -74,102 +84,140 @@ public class CraftingTableUI {
     }
 
     private void displayMainItems() {
-
-        System.out.println("\n==================================");
-        System.out.println("           MAIN ITEMS");
-        System.out.println("==================================");
-
-        System.out.println("\n1. NETHERITE STEAK");
-        System.out.println("   Grilled steak with a dark");
-        System.out.println("   peppercorn crust and roasted");
-        System.out.println("   garlic butter.");
-        System.out.println("   Price: $19.99");
-
-        System.out.println("\n----------------------------------");
-
-        System.out.println("\n2. BLAZE-GRILLED CHICKEN");
-        System.out.println("   Smoky chili-glazed chicken.");
-        System.out.println("   Price: $14.99");
-
-        System.out.println("\n----------------------------------");
-
-        System.out.println("\n3. GUARDIAN'S CATCH");
-        System.out.println("   Herb-crusted salmon with");
-        System.out.println("   lemon butter.");
-        System.out.println("   Price: $16.99");
-
-        System.out.println("\n----------------------------------");
-
-        System.out.println("\n4. VILLAGE HEARTH POT PIE");
-        System.out.println("   Chicken, mushroom, and");
-        System.out.println("   vegetable pot pie.");
-        System.out.println("   Price: $13.49");
-
-        System.out.println("\n==================================");
+        displayCategory("MAIN", "MAIN ITEMS");
     }
 
     private void displaySides() {
-
-        System.out.println("\n==================================");
-        System.out.println("              SIDES");
-        System.out.println("==================================");
-
-        System.out.println("\n1. CRISPY CREEPER CUBES");
-        System.out.println("   Crispy diced potatoes with green");
-        System.out.println("   herb seasoning and garlic dip.");
-        System.out.println("   Price: $4.99");
-
-        System.out.println("\n----------------------------------");
-
-        System.out.println("\n2. MOOSHROOM CAPS");
-        System.out.println("   Stuffed mushrooms with garlic,");
-        System.out.println("   herbs, and melted cheese.");
-        System.out.println("   Price: $6.49");
-
-        System.out.println("\n----------------------------------");
-
-        System.out.println("\n3. GOLDEN CARROT MEDLEY");
-        System.out.println("   Honey-roasted carrots with");
-        System.out.println("   a touch of cinnamon.");
-        System.out.println("   Price: $4.49");
-
-        System.out.println("\n----------------------------------");
-
-        System.out.println("\n4. VILLAGE BAKER'S BREAD");
-        System.out.println("   Fresh garlic herb bread.");
-        System.out.println("   Price: $3.49");
-
-        System.out.println("\n==================================");
+        displayCategory("SIDE", "SIDES");
     }
 
     private void displayDesserts() {
+        displayCategory("DESSERT", "DESSERTS");
+    }
+
+    private void displayCategory(String category, String heading) {
+
+        List<MenuItem> availableItems = new ArrayList<>();
 
         System.out.println("\n==================================");
-        System.out.println("             DESSERTS");
+        System.out.println("           " + heading);
         System.out.println("==================================");
 
-        System.out.println("\n1. ENCHANTED GOLDEN APPLE PIE");
-        System.out.println("   Warm cinnamon apple pie with");
-        System.out.println("   golden caramel glaze and");
-        System.out.println("   vanilla ice cream.");
-        System.out.println("   Price: $8.49");
+        int itemNumber = 1;
 
-        System.out.println("\n----------------------------------");
+        for (MenuItem item : menu.getMenuItems()) {
 
-        System.out.println("\n2. DRAGON EGG LAVA CAKE");
-        System.out.println("   Dark chocolate lava cake with");
-        System.out.println("   a molten center and raspberry");
-        System.out.println("   sauce.");
-        System.out.println("   Price: $8.99");
+            if (item.isAvailable()
+                    && category.equalsIgnoreCase(item.getMenuCategory())) {
 
-        System.out.println("\n----------------------------------");
+                availableItems.add(item);
 
-        System.out.println("\n3. CHORUS FRUIT CHEESECAKE");
-        System.out.println("   Vanilla cheesecake with a");
-        System.out.println("   blackberry and blueberry swirl.");
-        System.out.println("   Price: $7.99");
+                System.out.println("\n" + itemNumber + ". "
+                        + item.getName().toUpperCase());
+
+                System.out.println("   " + item.getDescription());
+
+                System.out.printf("   Price: $%.2f%n",
+                        item.getBasePrice().doubleValue());
+
+                System.out.println("----------------------------------");
+
+                itemNumber++;
+            }
+        }
+
+        if (availableItems.isEmpty()) {
+            System.out.println("\nNo items are currently available.");
+            return;
+        }
+
+        System.out.println("\n0. Return to Menu");
+        System.out.print("\nSelect an item to add to your Loadout: ");
+
+        int selection = scanner.nextInt();
+
+        if (selection == 0) {
+            return;
+        }
+
+        if (selection < 1 || selection > availableItems.size()) {
+            System.out.println("\nInvalid item selection.");
+            return;
+        }
+
+        MenuItem selectedItem = availableItems.get(selection - 1);
+
+        System.out.print("Enter quantity: ");
+        int quantity = scanner.nextInt();
+
+        if (quantity <= 0) {
+            System.out.println("\nPlease enter a quantity greater than zero.");
+            return;
+        }
+
+        addToLoadout(selectedItem, quantity);
+    }
+
+    private void addToLoadout(MenuItem menuItem, int quantity) {
+
+        for (OrderItem orderItem : loadout) {
+
+            if (orderItem.getMenuItem().getId()
+                    .equals(menuItem.getId())) {
+
+                orderItem.setQuantity(
+                        orderItem.getQuantity() + quantity
+                );
+
+                System.out.println("\nAdded " + quantity + " more "
+                        + menuItem.getName() + " to your Loadout!");
+
+                return;
+            }
+        }
+
+        loadout.add(new OrderItem(menuItem, quantity));
+
+        System.out.println("\n" + menuItem.getName()
+                + " added to your Loadout!");
+    }
+
+    private void displayLoadout() {
 
         System.out.println("\n==================================");
+        System.out.println("             YOUR LOADOUT");
+        System.out.println("==================================");
+
+        if (loadout.isEmpty()) {
+            System.out.println("\nYour Loadout is currently empty.");
+            return;
+        }
+
+        BigDecimal total = BigDecimal.ZERO;
+
+        for (OrderItem orderItem : loadout) {
+
+            MenuItem item = orderItem.getMenuItem();
+
+            System.out.println("\n" + item.getName());
+
+            System.out.println("   Quantity: " + orderItem.getQuantity());
+
+            System.out.printf("   Unit Price: $%.2f%n",
+                    item.getBasePrice().doubleValue());
+
+            System.out.printf("   Subtotal: $%.2f%n",
+                    orderItem.getSubtotal().doubleValue());
+
+            total = total.add(orderItem.getSubtotal());
+        }
+
+        System.out.println("\n----------------------------------");
+
+        System.out.printf("ORDER SUBTOTAL: $%.2f%n",
+                total.doubleValue());
+
+        System.out.println("==================================");
     }
 
     private void displayFullMenu() {
@@ -180,9 +228,7 @@ public class CraftingTableUI {
         System.out.println("==================================");
 
         displayMainItems();
-
         displaySides();
-
         displayDesserts();
 
         System.out.println("\n==================================");
