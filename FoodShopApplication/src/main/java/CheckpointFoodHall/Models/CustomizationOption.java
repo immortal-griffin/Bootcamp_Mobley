@@ -4,46 +4,34 @@ import java.math.BigDecimal;
 
 public class CustomizationOption {
 
+    private String id;
     private String name;
-    private String description;
-    private BigDecimal additionalPrice;
+    private BigDecimal priceAdjustment;
 
-    // No-argument constructor
     public CustomizationOption() {
     }
 
-    // Parameterized constructor
-    public CustomizationOption(String name, String description,
-                               BigDecimal additionalPrice) {
-
-        this.name = name;
-        this.description = description;
-        this.additionalPrice = additionalPrice;
+    public String getId() {
+        return id;
     }
 
-    // Getters
     public String getName() {
         return name;
     }
 
-    public String getDescription() {
-        return description;
+    public BigDecimal getPriceAdjustment() {
+        return priceAdjustment;
     }
 
-    public BigDecimal getAdditionalPrice() {
-        return additionalPrice;
+    public void setId(String id) {
+        this.id = id;
     }
 
-    // Setters
     public void setName(String name) {
         this.name = name;
     }
 
-    public void setDescription(String description) {
-        this.description = description;
-    }
-
-    public void setAdditionalPrice(BigDecimal additionalPrice) {
-        this.additionalPrice = additionalPrice;
+    public void setPriceAdjustment(BigDecimal priceAdjustment) {
+        this.priceAdjustment = priceAdjustment;
     }
 }

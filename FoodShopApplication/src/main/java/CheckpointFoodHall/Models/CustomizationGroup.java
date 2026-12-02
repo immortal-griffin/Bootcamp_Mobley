@@ -4,32 +4,19 @@ import java.util.List;
 
 public class CustomizationGroup {
 
+    private String id;
     private String name;
     private boolean required;
-    private String selectionType;
-    private int minSelections;
-    private int maxSelections;
-    private List<CustomizationOption> options;
+    private String selectionMode;
+    private List<CustomizationOption> choices;
 
-    // No-argument constructor
     public CustomizationGroup() {
     }
 
-    // Parameterized constructor
-    public CustomizationGroup(String name, boolean required,
-                              String selectionType, int minSelections,
-                              int maxSelections,
-                              List<CustomizationOption> options) {
-
-        this.name = name;
-        this.required = required;
-        this.selectionType = selectionType;
-        this.minSelections = minSelections;
-        this.maxSelections = maxSelections;
-        this.options = options;
+    public String getId() {
+        return id;
     }
 
-    // Getters
     public String getName() {
         return name;
     }
@@ -38,23 +25,18 @@ public class CustomizationGroup {
         return required;
     }
 
-    public String getSelectionType() {
-        return selectionType;
+    public String getSelectionMode() {
+        return selectionMode;
     }
 
-    public int getMinSelections() {
-        return minSelections;
+    public List<CustomizationOption> getChoices() {
+        return choices;
     }
 
-    public int getMaxSelections() {
-        return maxSelections;
+    public void setId(String id) {
+        this.id = id;
     }
 
-    public List<CustomizationOption> getOptions() {
-        return options;
-    }
-
-    // Setters
     public void setName(String name) {
         this.name = name;
     }
@@ -63,19 +45,11 @@ public class CustomizationGroup {
         this.required = required;
     }
 
-    public void setSelectionType(String selectionType) {
-        this.selectionType = selectionType;
+    public void setSelectionMode(String selectionMode) {
+        this.selectionMode = selectionMode;
     }
 
-    public void setMinSelections(int minSelections) {
-        this.minSelections = minSelections;
-    }
-
-    public void setMaxSelections(int maxSelections) {
-        this.maxSelections = maxSelections;
-    }
-
-    public void setOptions(List<CustomizationOption> options) {
-        this.options = options;
+    public void setChoices(List<CustomizationOption> choices) {
+        this.choices = choices;
     }
 }
