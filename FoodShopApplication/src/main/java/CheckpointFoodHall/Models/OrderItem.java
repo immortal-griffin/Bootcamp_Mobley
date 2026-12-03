@@ -1,29 +1,59 @@
 package CheckpointFoodHall.Models;
 
 import CheckpointFoodHall.Menu.MenuItem;
+import CheckpointFoodHall.RestaurantInfo;
 
 import java.math.BigDecimal;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 
 public class OrderItem {
 
-    private MenuItem menuItem;
+    private final RestaurantInfo restaurant;
+    private final MenuItem menuItem;
     private int quantity;
 
     private Map<String, List<CustomizationOption>> selectedCustomizations;
 
-    public OrderItem(MenuItem menuItem, int quantity) {
-        this(menuItem, quantity, new HashMap<>());
+    public OrderItem(RestaurantInfo restaurant,
+                     MenuItem menuItem,
+                     int quantity) {
+
+        this(restaurant, menuItem, quantity, new HashMap<>());
     }
 
-    public OrderItem(MenuItem menuItem, int quantity,
+    public OrderItem(RestaurantInfo restaurant,
+                     MenuItem menuItem,
+                     int quantity,
                      Map<String, List<CustomizationOption>> selectedCustomizations) {
 
-        this.menuItem = menuItem;
-        this.quantity = quantity;
-        this.selectedCustomizations = selectedCustomizations;
+        this.restaurant = Objects.requireNonNull(
+                restaurant, "Restaurant is required"
+        );
+
+        this.menuItem = Objects.requireNonNull(
+                menuItem, "Menu item is required"
+        );
+
+        setQuantity(quantity);
+
+        this.selectedCustomizations = Objects.requireNonNull(
+                selectedCustomizations, "Customizations are required"
+        );
+    }
+
+    public RestaurantInfo getRestaurant() {
+        return restaurant;
+    }
+
+    public String getRestaurantId() {
+        return restaurant.getId();
+    }
+
+    public String getRestaurantName() {
+        return restaurant.getName();
     }
 
     public MenuItem getMenuItem() {
@@ -35,6 +65,13 @@ public class OrderItem {
     }
 
     public void setQuantity(int quantity) {
+
+        if (quantity < 1) {
+            throw new IllegalArgumentException(
+                    "Quantity must be at least 1"
+            );
+        }
+
         this.quantity = quantity;
     }
 
@@ -44,7 +81,10 @@ public class OrderItem {
 
     public void setSelectedCustomizations(
             Map<String, List<CustomizationOption>> selectedCustomizations) {
-        this.selectedCustomizations = selectedCustomizations;
+
+        this.selectedCustomizations = Objects.requireNonNull(
+                selectedCustomizations, "Customizations are required"
+        );
     }
 
     public BigDecimal getUnitPrice() {
@@ -54,7 +94,6 @@ public class OrderItem {
         for (List<CustomizationOption> options : selectedCustomizations.values()) {
 
             for (CustomizationOption option : options) {
-
                 price = price.add(option.getPriceAdjustment());
             }
         }
@@ -64,7 +103,9 @@ public class OrderItem {
 
     public BigDecimal getSubtotal() {
 
-        return getUnitPrice().multiply(BigDecimal.valueOf(quantity));
+        return getUnitPrice().multiply(
+                BigDecimal.valueOf(quantity)
+        );
     }
 
     public boolean hasSameCustomizations(
@@ -100,5 +141,15 @@ public class OrderItem {
         }
 
         return true;
+    }
+
+    public boolean canMergeWith(
+            RestaurantInfo otherRestaurant,
+            MenuItem otherMenuItem,
+            Map<String, List<CustomizationOption>> otherCustomizations) {
+
+        return getRestaurantId().equals(otherRestaurant.getId())
+                && menuItem.getId().equals(otherMenuItem.getId())
+                && hasSameCustomizations(otherCustomizations);
     }
 }

@@ -1,13 +1,15 @@
 package CheckpointFoodHall.UserInterface;
 
-import CheckpointFoodHall.CraftingTableLoader;
-import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.RestaurantMenuLoader;
+import CheckpointFoodHall.Models.RestaurantMenu;
 
 public class CheckpointMain {
 
     public static void main(String[] args) {
 
-        CraftingTableMenu menu = CraftingTableLoader.loadMenu();
+        RestaurantMenu menu = RestaurantMenuLoader.loadMenu(
+                "crafting_table_menu.json"
+        );
 
         ConsoleUI consoleUI = new ConsoleUI(menu);
 

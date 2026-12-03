@@ -1,6 +1,6 @@
 package CheckpointFoodHall.TheCraftingTable;
 
-import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.Models.RestaurantMenu;
 import CheckpointFoodHall.Menu.MenuItem;
 import CheckpointFoodHall.Models.OrderItem;
 import CheckpointFoodHall.Models.CustomizationGroup;
@@ -13,7 +13,6 @@ import CheckpointFoodHall.Services.ReceiptFileManager;
 
 import java.io.IOException;
 import java.nio.file.Path;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -22,17 +21,22 @@ import java.util.Scanner;
 
 public class CraftingTableUI {
 
-    private Scanner scanner;
-    private CraftingTableMenu menu;
-    private final Order order = new Order();
-    private final List<OrderItem> loadout = order.getItems();
+    private final Scanner scanner;
+    private final RestaurantMenu menu;
+    private final Order order;
+    private final List<OrderItem> loadout;
     private final CheckoutService checkoutService = new CheckoutService();
     private final ReceiptPrinter receiptPrinter = new ReceiptPrinter();
     private final ReceiptFileManager receiptFileManager = new ReceiptFileManager();
 
-    public CraftingTableUI(Scanner scanner, CraftingTableMenu menu) {
+    public CraftingTableUI(Scanner scanner,
+                           RestaurantMenu menu,
+                           Order order) {
+
         this.scanner = scanner;
         this.menu = menu;
+        this.order = order;
+        this.loadout = order.getItems();
     }
 
     public void start() {
@@ -45,7 +49,7 @@ public class CraftingTableUI {
         while (browsing) {
 
             System.out.println("\n==================================");
-            System.out.println("       THE CRAFTING TABLE");
+            System.out.println("       " + menu.getRestaurant().getName().toUpperCase());
             System.out.println("==================================");
             System.out.println("1. Main Dishes");
             System.out.println("2. Side Dishes");
@@ -262,23 +266,12 @@ public class CraftingTableUI {
             int quantity,
             Map<String, List<CustomizationOption>> customizations) {
 
-        for (OrderItem orderItem : loadout) {
-
-            if (orderItem.getMenuItem().getId().equals(item.getId())
-                    && orderItem.hasSameCustomizations(customizations)) {
-
-                orderItem.setQuantity(orderItem.getQuantity() + quantity);
-
-                System.out.println(
-                        "\nAdded " + quantity + " more "
-                                + item.getName() + " to your Loadout!"
-                );
-
-                return;
-            }
-        }
-
-        loadout.add(new OrderItem(item, quantity, customizations));
+        order.addItem(
+                menu.getRestaurant(),
+                item,
+                quantity,
+                customizations
+        );
 
         System.out.println(
                 "\n" + quantity + " x " + item.getName()
@@ -303,6 +296,10 @@ public class CraftingTableUI {
 
                 System.out.println("\n" + (i + 1) + ". "
                         + item.getMenuItem().getName());
+
+                System.out.println(
+                        "Restaurant: " + item.getRestaurantName()
+                );
 
                 System.out.println("Quantity: " + item.getQuantity());
                 System.out.println("Unit Price: $" + item.getUnitPrice());
@@ -373,6 +370,11 @@ public class CraftingTableUI {
                     + item.getMenuItem().getName()
                     + " (Quantity: " + item.getQuantity()
                     + ", Subtotal: $" + item.getSubtotal() + ")");
+
+            // Display the originating restaurant
+            System.out.println(
+                    "   Restaurant: " + item.getRestaurantName()
+            );
 
             for (List<CustomizationOption> options
                     : item.getSelectedCustomizations().values()) {
@@ -454,7 +456,8 @@ public class CraftingTableUI {
         if (groups == null || groups.isEmpty()) {
 
             System.out.println(
-                    "\nThis item has no available customizations.");
+                    "\nThis item has no available customizations."
+            );
 
             return;
         }
@@ -462,33 +465,39 @@ public class CraftingTableUI {
         Map<String, List<CustomizationOption>> newCustomizations =
                 customizeItem(item.getMenuItem());
 
-        item.setSelectedCustomizations(newCustomizations);
-
         for (OrderItem otherItem : loadout) {
 
             if (otherItem == item) {
                 continue;
             }
 
-            boolean sameMenuItem = otherItem.getMenuItem().getId()
-                    .equals(item.getMenuItem().getId());
-
-            if (sameMenuItem
-                    && otherItem.hasSameCustomizations(newCustomizations)) {
+            if (otherItem.canMergeWith(
+                    item.getRestaurant(),
+                    item.getMenuItem(),
+                    newCustomizations)) {
 
                 otherItem.setQuantity(
-                        otherItem.getQuantity() + item.getQuantity());
+                        Math.addExact(
+                                otherItem.getQuantity(),
+                                item.getQuantity()
+                        )
+                );
 
                 loadout.remove(item);
 
                 System.out.println(
-                        "\nMatching items combined in your Loadout!");
+                        "\nMatching items combined in your Loadout!"
+                );
 
                 return;
             }
         }
 
-        System.out.println("\nCustomizations successfully updated!");
+        item.setSelectedCustomizations(newCustomizations);
+
+        System.out.println(
+                "\nCustomizations successfully updated!"
+        );
     }
 
     private void removeFromLoadout() {
@@ -616,9 +625,7 @@ public class CraftingTableUI {
 
                 case 1:
 
-                    Receipt receipt = checkoutService.completeOrder(
-                            "The Crafting Table", order
-                    );
+                    Receipt receipt = checkoutService.completeOrder(order);
 
                     receiptPrinter.printReceipt(receipt);
 

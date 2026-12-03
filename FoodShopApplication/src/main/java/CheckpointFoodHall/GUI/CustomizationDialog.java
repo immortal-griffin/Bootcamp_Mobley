@@ -1,6 +1,7 @@
 package CheckpointFoodHall.GUI;
 
 import CheckpointFoodHall.Menu.MenuItem;
+import CheckpointFoodHall.RestaurantInfo;
 import CheckpointFoodHall.Models.CustomizationGroup;
 import CheckpointFoodHall.Models.CustomizationOption;
 import CheckpointFoodHall.Models.OrderItem;
@@ -20,6 +21,7 @@ public class CustomizationDialog extends JDialog {
     private static final Color EMERALD =
             new Color(130, 173, 100);
 
+    private final RestaurantInfo restaurant;
     private final MenuItem menuItem;
 
     private final Map<CustomizationGroup,
@@ -46,10 +48,12 @@ public class CustomizationDialog extends JDialog {
 
     public CustomizationDialog(
             JFrame parent,
+            RestaurantInfo restaurant,
             MenuItem menuItem) {
 
         super(parent, "Customize Your Meal", true);
 
+        this.restaurant = restaurant;
         this.menuItem = menuItem;
 
         setSize(680, 850);
@@ -140,7 +144,7 @@ public class CustomizationDialog extends JDialog {
             JFrame parent,
             OrderItem existingItem) {
 
-        this(parent, existingItem.getMenuItem());
+        this(parent, existingItem.getRestaurant(), existingItem.getMenuItem());
 
         editing = true;
 
@@ -209,7 +213,7 @@ public class CustomizationDialog extends JDialog {
         );
 
         JLabel brand = CheckpointTheme.createLabel(
-                "THE CRAFTING TABLE",
+                restaurant.getName().toUpperCase(java.util.Locale.ROOT),
                 new Font("Segoe UI", Font.BOLD, 14)
         );
 
@@ -364,9 +368,7 @@ public class CustomizationDialog extends JDialog {
 
         ResponsiveImagePanel artwork =
                 new ResponsiveImagePanel(
-                        "/images/food/crafting_table/"
-                                + menuItem.getId()
-                                + ".jpg"
+                        getFoodArtworkPath()
                 );
 
         artwork.setPreferredSize(
@@ -961,6 +963,7 @@ public class CustomizationDialog extends JDialog {
     private void updatePrice() {
 
         OrderItem preview = new OrderItem(
+                restaurant,
                 menuItem,
                 quantity,
                 getSelectedCustomizations()
@@ -1017,6 +1020,7 @@ public class CustomizationDialog extends JDialog {
         }
 
         result = new OrderItem(
+                restaurant,
                 menuItem,
                 quantity,
                 getSelectedCustomizations()
@@ -1028,5 +1032,17 @@ public class CustomizationDialog extends JDialog {
     public OrderItem getResult() {
 
         return result;
+    }
+
+    private String getFoodArtworkPath() {
+        String folder = switch (restaurant.getId()) {
+            case "the_crafting_table" -> "crafting_table";
+            case "night_city_noodles" -> "night_city_noodles";
+            case "atomic_bites" -> "atomic_bites";
+            case "poke_pantry" -> "poke_pantry";
+            case "the_great_hall" -> "great_hall";
+            default -> restaurant.getId();
+        };
+        return "/images/food/" + folder + "/" + menuItem.getId() + ".jpg";
     }
 }

@@ -5,20 +5,20 @@ import CheckpointFoodHall.RestaurantInfo;
 
 import java.util.List;
 
-public class CraftingTableMenu {
+public class RestaurantMenu {
 
     private int schemaVersion;
     private RestaurantInfo restaurant;
     private List<MenuItem> menuItems;
 
     // No-argument constructor
-    public CraftingTableMenu() {
+    public RestaurantMenu() {
     }
 
     // Parameterized constructor
-    public CraftingTableMenu(int schemaVersion,
-                             RestaurantInfo restaurant,
-                             List<MenuItem> menuItems) {
+    public RestaurantMenu(int schemaVersion,
+                          RestaurantInfo restaurant,
+                          List<MenuItem> menuItems) {
 
         this.schemaVersion = schemaVersion;
         this.restaurant = restaurant;

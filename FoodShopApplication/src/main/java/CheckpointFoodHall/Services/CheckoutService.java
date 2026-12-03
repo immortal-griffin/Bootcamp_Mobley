@@ -10,7 +10,7 @@ public class CheckoutService {
         return order != null && !order.isEmpty();
     }
 
-    public Receipt completeOrder(String restaurantName, Order order) {
+    public Receipt completeOrder(Order order) {
 
         if (!canCheckout(order)) {
 
@@ -19,7 +19,7 @@ public class CheckoutService {
             );
         }
 
-        Receipt receipt = new Receipt(restaurantName, order);
+        Receipt receipt = new Receipt(order);
 
         order.clear();
 

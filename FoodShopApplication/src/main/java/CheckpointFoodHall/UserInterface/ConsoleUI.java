@@ -1,39 +1,44 @@
 package CheckpointFoodHall.UserInterface;
 
-import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.Models.Order;
+import CheckpointFoodHall.Models.RestaurantMenu;
 import CheckpointFoodHall.TheCraftingTable.CraftingTableUI;
 
 import java.util.Scanner;
 
 public class ConsoleUI {
 
-    private Scanner scanner = new Scanner(System.in);
-    private CraftingTableMenu menu;
+    private final Scanner scanner = new Scanner(System.in);
+    private final RestaurantMenu menu;
 
-    public ConsoleUI(CraftingTableMenu menu) {
+    // Shared Universal Loadout
+    private final Order order = new Order();
+
+    public ConsoleUI(RestaurantMenu menu) {
         this.menu = menu;
     }
 
     public void start() {
 
-        boolean running = true;
+        boolean browsing = true;
 
         System.out.println("==================================");
         System.out.println("       WELCOME TO CHECKPOINT");
         System.out.println("  Refuel for your next adventure.");
         System.out.println("==================================");
 
-        while (running) {
+        while (browsing) {
 
             displayMainMenu();
 
-            int choice = scanner.nextInt();
+            int choice = readInt();
 
             switch (choice) {
 
                 case 1:
                     CraftingTableUI craftingTable =
-                            new CraftingTableUI(scanner, menu);
+                            new CraftingTableUI(scanner, menu, order);
+
                     craftingTable.start();
                     break;
 
@@ -55,7 +60,7 @@ public class ConsoleUI {
 
                 case 0:
                     System.out.println("\nThanks for stopping by Checkpoint!");
-                    running = false;
+                    browsing = false;
                     break;
 
                 default:
@@ -69,7 +74,14 @@ public class ConsoleUI {
 
     private void displayMainMenu() {
 
-        System.out.println("\nNow serving: The Crafting Table");
+        System.out.println("\nNow serving: "
+                + menu.getRestaurant().getName());
+
+        System.out.println("\n========== YOUR LOADOUT ==========");
+        System.out.println("Total Items: " + order.getTotalQuantity());
+        System.out.println("Order Total: $" + order.getTotal());
+        System.out.println("==================================");
+
         System.out.println("\nAvailable Restaurants:");
 
         System.out.println("1. The Crafting Table");
@@ -80,5 +92,20 @@ public class ConsoleUI {
         System.out.println("0. Exit");
 
         System.out.print("\nChoose a restaurant (0-5): ");
+    }
+
+    private int readInt() {
+
+        while (true) {
+
+            String input = scanner.nextLine();
+
+            try {
+                return Integer.parseInt(input.trim());
+
+            } catch (NumberFormatException e) {
+                System.out.print("Please enter a valid number: ");
+            }
+        }
     }
 }

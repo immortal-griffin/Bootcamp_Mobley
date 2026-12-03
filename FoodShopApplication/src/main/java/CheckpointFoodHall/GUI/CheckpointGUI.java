@@ -3,8 +3,8 @@ package CheckpointFoodHall.GUI;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 
-import CheckpointFoodHall.CraftingTableLoader;
-import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.RestaurantMenuLoader;
+import CheckpointFoodHall.Models.RestaurantMenu;
 
 public class CheckpointGUI {
 
@@ -25,7 +25,9 @@ public class CheckpointGUI {
                 );
             }
 
-            CraftingTableMenu menu = CraftingTableLoader.loadMenu();
+            RestaurantMenu menu = RestaurantMenuLoader.loadMenu(
+                    "crafting_table_menu.json"
+            );
 
             CheckpointFrame frame = new CheckpointFrame(menu);
 

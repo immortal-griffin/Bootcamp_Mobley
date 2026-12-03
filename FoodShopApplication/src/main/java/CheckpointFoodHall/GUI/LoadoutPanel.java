@@ -1,4 +1,3 @@
-
 package CheckpointFoodHall.GUI;
 
 import CheckpointFoodHall.Models.CustomizationOption;
@@ -20,8 +19,7 @@ import java.util.Map;
 
 public class LoadoutPanel extends JPanel {
 
-    private static final Color EMERALD =
-            new Color(130, 173, 100);
+    private static final Color ACCENT = CheckpointTheme.GOLD;
 
     private static final Color REMOVE_COLOR =
             new Color(217, 130, 130);
@@ -159,7 +157,7 @@ public class LoadoutPanel extends JPanel {
 
         backButton.addActionListener(
                 e -> frame.showScreen(
-                        "CRAFTING_TABLE"
+                        "HOME"
                 )
         );
 
@@ -176,23 +174,6 @@ public class LoadoutPanel extends JPanel {
                 SwingConstants.CENTER
         );
 
-        JButton homeButton =
-                CheckpointTheme.createButton(
-                        "Marketplace"
-                );
-
-        homeButton.setBackground(
-                CheckpointTheme.SURFACE_LIGHT
-        );
-
-        homeButton.setForeground(
-                CheckpointTheme.TEXT
-        );
-
-        homeButton.addActionListener(
-                e -> frame.showScreen("HOME")
-        );
-
         navigation.add(
                 backButton,
                 BorderLayout.WEST
@@ -204,7 +185,7 @@ public class LoadoutPanel extends JPanel {
         );
 
         navigation.add(
-                homeButton,
+                Box.createHorizontalStrut(backButton.getPreferredSize().width),
                 BorderLayout.EAST
         );
 
@@ -217,9 +198,9 @@ public class LoadoutPanel extends JPanel {
 
         GradientPanel background =
                 new GradientPanel(
-                        new Color(32, 61, 43),
+                        new Color(34, 36, 40),
                         CheckpointTheme.BACKGROUND,
-                        new Color(57, 43, 26)
+                        new Color(43, 37, 25)
                 );
 
         background.setLayout(
@@ -386,11 +367,11 @@ public class LoadoutPanel extends JPanel {
 
         JLabel restaurant =
                 CheckpointTheme.createLabel(
-                        "THE CRAFTING TABLE",
+                        "ALL RESTAURANTS",
                         new Font("Segoe UI", Font.BOLD, 15)
                 );
 
-        restaurant.setForeground(EMERALD);
+        restaurant.setForeground(ACCENT);
 
         restaurantRow.add(
                 restaurant,
@@ -417,6 +398,52 @@ public class LoadoutPanel extends JPanel {
         header.add(restaurantRow);
 
         return header;
+    }
+
+    // Restaurant grouping and subtotal
+
+    private JPanel createRestaurantHeading(String restaurantId, String restaurantName) {
+        JPanel heading = new JPanel(new BorderLayout(16, 8));
+        heading.setBackground(CheckpointTheme.SURFACE);
+        heading.setAlignmentX(Component.LEFT_ALIGNMENT);
+        heading.setBorder(BorderFactory.createCompoundBorder(
+                BorderFactory.createMatteBorder(0, 3, 0, 0, ACCENT),
+                new EmptyBorder(14, 16, 14, 16)
+        ));
+
+        JLabel name = CheckpointTheme.createLabel(
+                restaurantName, CheckpointTheme.HEADING_FONT);
+        name.setForeground(ACCENT);
+
+        int quantity = order.getRestaurantQuantity(restaurantId);
+        JLabel count = CheckpointTheme.createLabel(
+                quantity + (quantity == 1 ? " item" : " items"),
+                CheckpointTheme.BODY_FONT);
+        count.setForeground(CheckpointTheme.MUTED_TEXT);
+
+        JLabel subtotal = CheckpointTheme.createLabel(
+                "Subtotal: " + formatPrice(order.getRestaurantSubtotal(restaurantId)),
+                CheckpointTheme.BODY_FONT);
+        subtotal.setForeground(CheckpointTheme.GOLD);
+
+        heading.add(name, BorderLayout.WEST);
+        heading.add(count, BorderLayout.SOUTH);
+        heading.add(subtotal, BorderLayout.EAST);
+        heading.setMaximumSize(new Dimension(
+                Integer.MAX_VALUE, heading.getPreferredSize().height));
+        return heading;
+    }
+
+    private String getFoodArtworkPath(OrderItem item) {
+        String folder = switch (item.getRestaurantId()) {
+            case "the_crafting_table" -> "crafting_table";
+            case "night_city_noodles" -> "night_city_noodles";
+            case "atomic_bites" -> "atomic_bites";
+            case "poke_pantry" -> "poke_pantry";
+            case "the_great_hall" -> "great_hall";
+            default -> item.getRestaurantId();
+        };
+        return "/images/food/" + folder + "/" + item.getMenuItem().getId() + ".jpg";
     }
 
     // Individual order item card
@@ -504,9 +531,7 @@ public class LoadoutPanel extends JPanel {
 
         ResponsiveImagePanel artwork =
                 new ResponsiveImagePanel(
-                        "/images/food/crafting_table/"
-                                + item.getMenuItem().getId()
-                                + ".jpg"
+                        getFoodArtworkPath(item)
                 );
 
         artwork.setPreferredSize(
@@ -696,7 +721,7 @@ public class LoadoutPanel extends JPanel {
                             )
                     );
 
-            groupName.setForeground(EMERALD);
+            groupName.setForeground(ACCENT);
 
             groupName.setAlignmentX(
                     Component.LEFT_ALIGNMENT
@@ -838,7 +863,7 @@ public class LoadoutPanel extends JPanel {
                     CheckpointTheme.SURFACE_LIGHT
             );
 
-            editButton.setForeground(EMERALD);
+            editButton.setForeground(ACCENT);
 
             editButton.addActionListener(
                     e -> editCustomizations(item)
@@ -972,7 +997,7 @@ public class LoadoutPanel extends JPanel {
 
         JButton exploreButton =
                 CheckpointTheme.createButton(
-                        "Explore the Menu"
+                        "Explore the Marketplace"
                 );
 
         exploreButton.setAlignmentX(
@@ -981,7 +1006,7 @@ public class LoadoutPanel extends JPanel {
 
         exploreButton.addActionListener(
                 e -> frame.showScreen(
-                        "CRAFTING_TABLE"
+                        "HOME"
                 )
         );
 
@@ -1052,7 +1077,7 @@ public class LoadoutPanel extends JPanel {
                         )
                 );
 
-        heading.setForeground(EMERALD);
+        heading.setForeground(ACCENT);
 
         information.add(heading);
 
@@ -1213,6 +1238,7 @@ public class LoadoutPanel extends JPanel {
         order.getItems().remove(item);
 
         order.addItem(
+                item.getRestaurant(),
                 updatedItem.getMenuItem(),
                 originalQuantity,
                 updatedItem.getSelectedCustomizations()
@@ -1235,16 +1261,20 @@ public class LoadoutPanel extends JPanel {
 
         } else {
 
-            for (OrderItem item
-                    : order.getItems()) {
+            for (Map.Entry<String, List<OrderItem>> entry
+                    : order.getItemsByRestaurant().entrySet()) {
 
-                itemsPanel.add(
-                        createOrderItemCard(item)
-                );
+                List<OrderItem> restaurantItems = entry.getValue();
+                itemsPanel.add(createRestaurantHeading(
+                        entry.getKey(), restaurantItems.get(0).getRestaurantName()));
+                itemsPanel.add(Box.createVerticalStrut(12));
 
-                itemsPanel.add(
-                        Box.createVerticalStrut(15)
-                );
+                for (OrderItem item : restaurantItems) {
+                    itemsPanel.add(createOrderItemCard(item));
+                    itemsPanel.add(Box.createVerticalStrut(15));
+                }
+
+                itemsPanel.add(Box.createVerticalStrut(10));
             }
         }
 
@@ -1259,7 +1289,10 @@ public class LoadoutPanel extends JPanel {
 
         quantityLabel.setText(quantityText);
 
-        headerQuantityLabel.setText(quantityText);
+        int restaurantCount = order.getRestaurantCount();
+        headerQuantityLabel.setText(quantityText + "  |  "
+                + restaurantCount
+                + (restaurantCount == 1 ? " restaurant" : " restaurants"));
 
         totalLabel.setText(
                 formatPrice(order.getTotal())
@@ -1298,11 +1331,7 @@ public class LoadoutPanel extends JPanel {
             return;
         }
 
-        Receipt receipt =
-                checkoutService.completeOrder(
-                        "The Crafting Table",
-                        order
-                );
+        Receipt receipt = checkoutService.completeOrder(order);
 
         Path savedPath = null;
 

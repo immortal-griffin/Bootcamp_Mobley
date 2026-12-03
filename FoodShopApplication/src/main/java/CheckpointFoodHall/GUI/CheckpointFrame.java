@@ -1,6 +1,6 @@
 package CheckpointFoodHall.GUI;
 
-import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.Models.RestaurantMenu;
 
 import javax.swing.*;
 import java.awt.*;
@@ -15,7 +15,7 @@ public class CheckpointFrame extends JFrame {
     private CraftingTablePanel craftingTablePanel;
     private LoadoutPanel loadoutPanel;
 
-    public CheckpointFrame(CraftingTableMenu menu) {
+    public CheckpointFrame(RestaurantMenu menu) {
 
         setTitle("Checkpoint | Refuel for your next adventure");
 
@@ -39,7 +39,7 @@ public class CheckpointFrame extends JFrame {
         return order;
     }
 
-    private void initializeScreens(CraftingTableMenu menu) {
+    private void initializeScreens(RestaurantMenu menu) {
 
         homePanel = new HomePanel(this);
 

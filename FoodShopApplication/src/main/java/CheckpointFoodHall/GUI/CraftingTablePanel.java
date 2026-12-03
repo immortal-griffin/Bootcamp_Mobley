@@ -1,7 +1,7 @@
 package CheckpointFoodHall.GUI;
 
 import CheckpointFoodHall.Menu.MenuItem;
-import CheckpointFoodHall.Models.CraftingTableMenu;
+import CheckpointFoodHall.Models.RestaurantMenu;
 import CheckpointFoodHall.Models.Order;
 import CheckpointFoodHall.Models.OrderItem;
 
@@ -30,7 +30,7 @@ public class CraftingTablePanel extends JPanel {
     private static final int MAX_CONTENT_WIDTH = 1100;
 
     private final CheckpointFrame frame;
-    private final CraftingTableMenu menu;
+    private final RestaurantMenu menu;
     private final Order order;
 
     private final Map<String, JButton> categoryButtons =
@@ -46,7 +46,7 @@ public class CraftingTablePanel extends JPanel {
 
     public CraftingTablePanel(
             CheckpointFrame frame,
-            CraftingTableMenu menu) {
+            RestaurantMenu menu) {
 
         this.frame = frame;
         this.menu = menu;
@@ -955,6 +955,7 @@ public class CraftingTablePanel extends JPanel {
         CustomizationDialog dialog =
                 new CustomizationDialog(
                         frame,
+                        menu.getRestaurant(),
                         item
                 );
 
@@ -967,6 +968,7 @@ public class CraftingTablePanel extends JPanel {
         }
 
         order.addItem(
+                result.getRestaurant(),
                 result.getMenuItem(),
                 result.getQuantity(),
                 result.getSelectedCustomizations()
@@ -975,14 +977,10 @@ public class CraftingTablePanel extends JPanel {
         refreshLoadoutButton();
     }
 
-    // Shared Loadout count
-
     public void refreshLoadoutButton() {
 
         loadoutButton.setText(
-                "Loadout ("
-                        + order.getTotalQuantity()
-                        + ")"
+                "Loadout (" + order.getTotalQuantity() + ")"
         );
     }
 }

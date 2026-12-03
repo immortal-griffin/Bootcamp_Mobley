@@ -1,4 +1,3 @@
-
 package CheckpointFoodHall.GUI;
 
 import CheckpointFoodHall.Models.Order;
@@ -14,9 +13,6 @@ import java.util.List;
 import java.util.Map;
 
 public class CheckoutDialog extends JDialog {
-
-    private static final Color EMERALD =
-            new Color(130, 173, 100);
 
     private final Order order;
 
@@ -141,9 +137,9 @@ public class CheckoutDialog extends JDialog {
 
         GradientPanel content =
                 new GradientPanel(
-                        new Color(32, 61, 43),
+                        new Color(34, 36, 40),
                         CheckpointTheme.BACKGROUND,
-                        new Color(57, 43, 26)
+                        new Color(43, 37, 25)
                 );
 
         content.setLayout(
@@ -157,54 +153,41 @@ public class CheckoutDialog extends JDialog {
                 new EmptyBorder(24, 24, 24, 24)
         );
 
-        JLabel restaurant =
-                CheckpointTheme.createLabel(
-                        "THE CRAFTING TABLE",
-                        CheckpointTheme.HEADING_FONT
-                );
+        int quantity = order.getTotalQuantity();
+        int restaurantCount = order.getRestaurantCount();
 
-        restaurant.setForeground(EMERALD);
-
-        restaurant.setAlignmentX(
-                Component.LEFT_ALIGNMENT
+        JLabel overview = CheckpointTheme.createLabel(
+                quantity + (quantity == 1 ? " item" : " items")
+                        + " | " + restaurantCount
+                        + (restaurantCount == 1 ? " restaurant" : " restaurants"),
+                CheckpointTheme.BODY_FONT
         );
+        overview.setForeground(CheckpointTheme.MUTED_TEXT);
+        overview.setAlignmentX(Component.LEFT_ALIGNMENT);
+        content.add(overview);
+        content.add(Box.createVerticalStrut(20));
 
-        content.add(restaurant);
+        for (Map.Entry<String, List<OrderItem>> entry
+                : order.getItemsByRestaurant().entrySet()) {
 
-        content.add(
-                Box.createVerticalStrut(8)
-        );
+            String restaurantId = entry.getKey();
+            List<OrderItem> items = entry.getValue();
+            if (items.isEmpty()) {
+                continue;
+            }
 
-        JLabel quantity =
-                CheckpointTheme.createLabel(
-                        order.getTotalQuantity()
-                                + " item(s) in your Loadout",
-                        CheckpointTheme.BODY_FONT
-                );
+            content.add(createRestaurantHeader(
+                    items.get(0).getRestaurantName(),
+                    order.getRestaurantQuantity(restaurantId),
+                    order.getRestaurantSubtotal(restaurantId)
+            ));
+            content.add(Box.createVerticalStrut(12));
 
-        quantity.setForeground(
-                CheckpointTheme.MUTED_TEXT
-        );
-
-        quantity.setAlignmentX(
-                Component.LEFT_ALIGNMENT
-        );
-
-        content.add(quantity);
-
-        content.add(
-                Box.createVerticalStrut(20)
-        );
-
-        for (OrderItem item : order.getItems()) {
-
-            content.add(
-                    createOrderItemCard(item)
-            );
-
-            content.add(
-                    Box.createVerticalStrut(12)
-            );
+            for (OrderItem item : items) {
+                content.add(createOrderItemCard(item));
+                content.add(Box.createVerticalStrut(12));
+            }
+            content.add(Box.createVerticalStrut(16));
         }
 
         content.add(Box.createVerticalGlue());
@@ -222,6 +205,50 @@ public class CheckoutDialog extends JDialog {
                 .setUnitIncrement(18);
 
         return scrollPane;
+    }
+
+    private JPanel createRestaurantHeader(String name, int quantity,
+                                          BigDecimal subtotal) {
+        JPanel header = new JPanel(new BorderLayout(12, 0));
+        header.setBackground(CheckpointTheme.SURFACE);
+        header.setBorder(new EmptyBorder(12, 14, 12, 14));
+        header.setAlignmentX(Component.LEFT_ALIGNMENT);
+
+        JPanel details = new JPanel();
+        details.setOpaque(false);
+        details.setLayout(new BoxLayout(details, BoxLayout.Y_AXIS));
+        JLabel title = CheckpointTheme.createLabel(name,
+                new Font("Segoe UI", Font.BOLD, 17));
+        title.setForeground(CheckpointTheme.GOLD);
+        JLabel count = CheckpointTheme.createLabel(
+                quantity + (quantity == 1 ? " item" : " items"),
+                CheckpointTheme.BODY_FONT);
+        count.setForeground(CheckpointTheme.MUTED_TEXT);
+        details.add(title);
+        details.add(count);
+
+        JLabel amount = CheckpointTheme.createLabel(
+                "Subtotal: " + formatPrice(subtotal),
+                CheckpointTheme.BODY_FONT);
+        amount.setForeground(CheckpointTheme.GOLD);
+        header.add(details, BorderLayout.CENTER);
+        header.add(amount, BorderLayout.EAST);
+        header.setMaximumSize(new Dimension(Integer.MAX_VALUE,
+                header.getPreferredSize().height));
+        return header;
+    }
+
+    private String getFoodArtworkPath(OrderItem item) {
+        String folder = switch (item.getRestaurantId()) {
+            case "the_crafting_table" -> "crafting_table";
+            case "night_city_noodles" -> "night_city_noodles";
+            case "atomic_bites" -> "atomic_bites";
+            case "poke_pantry" -> "poke_pantry";
+            case "the_great_hall" -> "great_hall";
+            default -> item.getRestaurantId();
+        };
+        return "/images/food/" + folder + "/"
+                + item.getMenuItem().getId() + ".jpg";
     }
 
     // Individual order review card
@@ -252,9 +279,7 @@ public class CheckoutDialog extends JDialog {
 
         ResponsiveImagePanel artwork =
                 new ResponsiveImagePanel(
-                        "/images/food/crafting_table/"
-                                + item.getMenuItem().getId()
-                                + ".jpg"
+                        getFoodArtworkPath(item)
                 );
 
         artwork.setPreferredSize(
@@ -347,7 +372,7 @@ public class CheckoutDialog extends JDialog {
                                 )
                         );
 
-                group.setForeground(EMERALD);
+                group.setForeground(CheckpointTheme.GOLD);
 
                 group.setAlignmentX(
                         Component.LEFT_ALIGNMENT
