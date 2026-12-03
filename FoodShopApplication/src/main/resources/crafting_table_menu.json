@@ -288,6 +288,370 @@
       "basePrice": 7.99,
       "available": true,
       "customizations": []
+    },
+    {
+      "id": "potion_of_resistance",
+      "name": "Potion of Resistance",
+      "description": "A tropical blend of mango, pineapple and orange punch with a touch of ginger. Brave the Nether, one sip at a time.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "no_ice",
+              "name": "No Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_ice",
+              "name": "Regular Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_ice",
+              "name": "Extra Ice",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "light_sweetness",
+              "name": "Light Sweetness",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_sweetness",
+              "name": "Regular Sweetness",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_sweet",
+              "name": "Extra Sweet",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "selectionMode": "MULTIPLE",
+          "required": false,
+          "choices": [
+            {
+              "id": "extra_ginger",
+              "name": "Extra Ginger",
+              "priceAdjustment": 0.50
+            },
+            {
+              "id": "mango_syrup",
+              "name": "Mango Syrup",
+              "priceAdjustment": 0.50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potion_of_swiftness",
+      "name": "Potion of Swiftness",
+      "description": "A sparkling blue raspberry lemonade with a refreshing splash of lime. A burst of flavor for adventurers on the move.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "no_ice",
+              "name": "No Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_ice",
+              "name": "Regular Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_ice",
+              "name": "Extra Ice",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "light_sweetness",
+              "name": "Light Sweetness",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_sweetness",
+              "name": "Regular Sweetness",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_sweet",
+              "name": "Extra Sweet",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "selectionMode": "MULTIPLE",
+          "required": false,
+          "choices": [
+            {
+              "id": "extra_lime",
+              "name": "Extra Lime",
+              "priceAdjustment": 0.50
+            },
+            {
+              "id": "blue_raspberry_syrup",
+              "name": "Blue Raspberry Syrup",
+              "priceAdjustment": 0.50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ender_elixir",
+      "name": "Ender Elixir",
+      "description": "A mysterious sparkling blend of blackberry, grape and rich purple fruit syrup. A taste from beyond the Overworld.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 5.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "no_ice",
+              "name": "No Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_ice",
+              "name": "Regular Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_ice",
+              "name": "Extra Ice",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "selectionMode": "MULTIPLE",
+          "required": false,
+          "choices": [
+            {
+              "id": "blackberry_syrup",
+              "name": "Blackberry Syrup",
+              "priceAdjustment": 0.50
+            },
+            {
+              "id": "grape_syrup",
+              "name": "Grape Syrup",
+              "priceAdjustment": 0.50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honey_bottle",
+      "name": "Honey Bottle",
+      "description": "Refreshing iced tea sweetened with golden honey and finished with fresh lemon. Straight from the village apiary.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 3.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "no_ice",
+              "name": "No Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_ice",
+              "name": "Regular Ice",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_ice",
+              "name": "Extra Ice",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "unsweetened",
+              "name": "Unsweetened",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "light_honey",
+              "name": "Light Honey",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "regular_honey",
+              "name": "Regular Honey",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "extra_honey",
+              "name": "Extra Honey",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "selectionMode": "MULTIPLE",
+          "required": false,
+          "choices": [
+            {
+              "id": "extra_lemon",
+              "name": "Extra Lemon",
+              "priceAdjustment": 0.50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mooshroom_milkshake",
+      "name": "Mooshroom Milkshake",
+      "description": "A thick and creamy milkshake served in a Minecraft-inspired milk bucket. A sweet discovery from the Mushroom Fields.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 5.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "flavor",
+          "name": "Flavor",
+          "selectionMode": "SINGLE",
+          "required": true,
+          "choices": [
+            {
+              "id": "vanilla",
+              "name": "Vanilla",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "strawberry",
+              "name": "Strawberry",
+              "priceAdjustment": 0.00
+            },
+            {
+              "id": "chocolate",
+              "name": "Chocolate",
+              "priceAdjustment": 0.00
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "selectionMode": "MULTIPLE",
+          "required": false,
+          "choices": [
+            {
+              "id": "whipped_cream",
+              "name": "Whipped Cream",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "chocolate_drizzle",
+              "name": "Chocolate Drizzle",
+              "priceAdjustment": 0.50
+            },
+            {
+              "id": "strawberry_drizzle",
+              "name": "Strawberry Drizzle",
+              "priceAdjustment": 0.50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water_bottle",
+      "name": "Water Bottle",
+      "description": "Pure, refreshing chilled bottled water. The beginning of every great brewing recipe.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 1.49,
+      "available": true,
+      "customizations": []
     }
   ]
 }

@@ -47,12 +47,13 @@ public class CraftingTableUI {
             System.out.println("\n==================================");
             System.out.println("       THE CRAFTING TABLE");
             System.out.println("==================================");
-            System.out.println("1. Main Items");
-            System.out.println("2. Sides");
+            System.out.println("1. Main Dishes");
+            System.out.println("2. Side Dishes");
             System.out.println("3. Desserts");
-            System.out.println("4. View Full Menu");
-            System.out.println("5. View Loadout");
-            System.out.println("6. Checkout");
+            System.out.println("4. Drinks & Beverages");
+            System.out.println("5. View Full Menu");
+            System.out.println("6. View Loadout");
+            System.out.println("7. Checkout");
             System.out.println("0. Return to Checkpoint");
 
             int choice = readInt("\nChoose an option: ");
@@ -72,14 +73,18 @@ public class CraftingTableUI {
                     break;
 
                 case 4:
-                    displayFullMenu();
+                    displayDrinks();
                     break;
 
                 case 5:
-                    displayLoadout();
+                    displayFullMenu();
                     break;
 
                 case 6:
+                    displayLoadout();
+                    break;
+
+                case 7:
                     checkout();
                     break;
 
@@ -519,8 +524,8 @@ public class CraftingTableUI {
 
         System.out.println("\n========== FULL MENU ==========");
 
-        String[] categories = {"MAIN", "SIDE", "DESSERT"};
-        String[] titles = {"MAIN ITEMS", "SIDES", "DESSERTS"};
+        String[] categories = {"MAIN", "SIDE", "DESSERT", "DRINK"};
+        String[] titles = {"MAIN ITEMS", "SIDES", "DESSERTS", "DRINKS & BEVERAGES"};
 
         for (int i = 0; i < categories.length; i++) {
 
@@ -650,5 +655,13 @@ public class CraftingTableUI {
                     System.out.println("Invalid selection.");
             }
         }
+    }
+
+    private void displayDrinks() {
+
+        selectFromCategory(
+                "DRINK",
+                "DRINKS & BEVERAGES"
+        );
     }
 }

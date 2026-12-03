@@ -1,8 +1,11 @@
 package CheckpointFoodHall.Models;
 
+import CheckpointFoodHall.Menu.MenuItem;
+
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 
 public class Order {
 
@@ -45,4 +48,41 @@ public class Order {
     public void clear() {
         items.clear();
     }
+
+    public void addItem(
+            MenuItem menuItem,
+            int quantity,
+            Map<String, List<CustomizationOption>> customizations) {
+
+        if (quantity < 1) {
+            throw new IllegalArgumentException(
+                    "Quantity must be at least one."
+            );
+        }
+
+        for (OrderItem existingItem : items) {
+
+            boolean sameItem = existingItem.getMenuItem()
+                    .getId().equals(menuItem.getId());
+
+            if (sameItem && existingItem.hasSameCustomizations(
+                    customizations)) {
+
+                existingItem.setQuantity(
+                        existingItem.getQuantity() + quantity
+                );
+
+                return;
+            }
+        }
+
+        items.add(
+                new OrderItem(
+                        menuItem,
+                        quantity,
+                        customizations
+                )
+        );
+    }
 }
+
