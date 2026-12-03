@@ -1,0 +1,30 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 95A9BC13
+Date: 12/02/2026 11:36 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Netherite Steak
+   Doneness:
+     - Medium
+   Extras:
+     - Extra Garlic Butter (+$1.0 each)
+   Unit Price: $20.99
+   Subtotal:   $20.99
+
+1 x Enchanted Golden Apple Pie
+   Unit Price: $8.49
+   Subtotal:   $8.49
+
+----------------------------------------
+ORDER TOTAL: $29.48
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

@@ -1,0 +1,35 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 5F21349B
+Date: 12/03/2026 11:25 AM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+2 x Netherite Steak
+   Doneness:
+     - Medium Rare
+   Extras:
+     - Extra Steak (+$6.0 each)
+     - Extra Garlic Butter (+$1.0 each)
+   Unit Price: $26.99
+   Subtotal:   $53.98
+
+1 x Crispy Creeper Cubes
+   Unit Price: $4.99
+   Subtotal:   $4.99
+
+1 x Dragon Egg Lava Cake
+   Unit Price: $8.99
+   Subtotal:   $8.99
+
+----------------------------------------
+ORDER TOTAL: $67.96
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

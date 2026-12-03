@@ -1,0 +1,22 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: D0E38B9C
+Date: 12/03/2026 02:00 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+2 x Crispy Creeper Cubes
+   Unit Price: $4.99
+   Subtotal:   $9.98
+
+----------------------------------------
+ORDER TOTAL: $9.98
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

@@ -1,0 +1,26 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: C2CA5EA4
+Date: 12/03/2026 02:12 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Ender Elixir
+   Ice Level:
+     - Regular Ice
+   Extras:
+     - Grape Syrup (+$0.50 each)
+   Unit Price: $5.99
+   Subtotal:   $5.99
+
+----------------------------------------
+ORDER TOTAL: $5.99
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

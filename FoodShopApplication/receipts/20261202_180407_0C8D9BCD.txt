@@ -1,0 +1,26 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 0C8D9BCD
+Date: 12/02/2026 06:04 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Crispy Creeper Cubes
+   Unit Price: $4.99
+   Subtotal:   $4.99
+
+1 x Enchanted Golden Apple Pie
+   Unit Price: $8.49
+   Subtotal:   $8.49
+
+----------------------------------------
+ORDER TOTAL: $13.48
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

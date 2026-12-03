@@ -1,0 +1,47 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 3AB3B62D
+Date: 12/03/2026 12:56 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Netherite Steak
+   Doneness:
+     - Medium Rare
+   Unit Price: $19.99
+   Subtotal:   $19.99
+
+2 x Potion of Resistance
+   Sweetness:
+     - Regular Sweetness
+   Ice Level:
+     - Regular Ice
+   Extras:
+     - Extra Ginger (+$0.50 each)
+     - Mango Syrup (+$0.50 each)
+   Unit Price: $5.99
+   Subtotal:   $11.98
+
+1 x Mooshroom Milkshake
+   Extras:
+     - Whipped Cream (+$0.75 each)
+   Flavor:
+     - Strawberry
+   Unit Price: $6.74
+   Subtotal:   $6.74
+
+1 x Water Bottle
+   Unit Price: $1.49
+   Subtotal:   $1.49
+
+----------------------------------------
+ORDER TOTAL: $40.20
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

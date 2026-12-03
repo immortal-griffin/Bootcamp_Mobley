@@ -1,0 +1,28 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 54EE5A1B
+Date: 12/03/2026 12:43 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Potion of Swiftness
+   Sweetness:
+     - Regular Sweetness
+   Ice Level:
+     - Regular Ice
+   Extras:
+     - Blue Raspberry Syrup (+$0.50 each)
+   Unit Price: $4.99
+   Subtotal:   $4.99
+
+----------------------------------------
+ORDER TOTAL: $4.99
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

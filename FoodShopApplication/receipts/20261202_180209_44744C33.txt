@@ -1,0 +1,30 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 44744C33
+Date: 12/02/2026 06:02 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Blaze-Grilled Chicken
+   Heat Level:
+     - Medium
+   Extras:
+     - Extra Blaze Glaze (+$1.0 each)
+   Unit Price: $15.99
+   Subtotal:   $15.99
+
+1 x Dragon Egg Lava Cake
+   Unit Price: $8.99
+   Subtotal:   $8.99
+
+----------------------------------------
+ORDER TOTAL: $24.98
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

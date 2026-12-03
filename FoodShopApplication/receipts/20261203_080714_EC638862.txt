@@ -1,0 +1,26 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: EC638862
+Date: 12/03/2026 08:07 AM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+50 x Netherite Steak
+   Doneness:
+     - Medium
+   Extras:
+     - Extra Garlic Butter (+$1.0 each)
+   Unit Price: $20.99
+   Subtotal:   $1049.50
+
+----------------------------------------
+ORDER TOTAL: $1049.50
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

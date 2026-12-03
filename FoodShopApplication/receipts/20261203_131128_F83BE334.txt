@@ -1,0 +1,24 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: F83BE334
+Date: 12/03/2026 01:11 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Village Hearth Pot Pie
+   Crust:
+     - Extra Flaky Crust (+$1.0 each)
+   Unit Price: $14.49
+   Subtotal:   $14.49
+
+----------------------------------------
+ORDER TOTAL: $14.49
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================
