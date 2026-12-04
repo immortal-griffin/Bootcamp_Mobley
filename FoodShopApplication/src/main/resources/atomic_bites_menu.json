@@ -1,0 +1,1409 @@
+{
+  "schemaVersion": 1,
+  "restaurant": {
+    "id": "atomic_bites",
+    "name": "Atomic Bites",
+    "currency": "USD"
+  },
+  "menuItems": [
+    {
+      "id": "brotherhood_burger",
+      "name": "The Brotherhood Burger",
+      "description": "Double smashed Brahmin beef patties, smoked Radstag bacon, melted cheddar and signature bunker sauce on a toasted brioche bun.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 16.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "armor_configuration",
+          "name": "Armor Configuration",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "t_45_standard_issue_american_cheese",
+              "name": "T-45 Standard Issue: American cheese",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "t_51_reinforced_irradiated_cheddar",
+              "name": "T-51 Reinforced: Irradiated Cheddar",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "t_60_advanced_meltdown_jack",
+              "name": "T-60 Advanced: Meltdown Jack",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "x_01_experimental_vault_aged_swiss",
+              "name": "X-01 Experimental: Vault-Aged Swiss",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "brotherhood_arsenal",
+          "name": "Brotherhood Arsenal",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "bunker_sauce",
+              "name": "Bunker Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "nuka_cola_bbq",
+              "name": "Nuka-Cola BBQ",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "deathclaw_venom",
+              "name": "Deathclaw Venom",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_sauce",
+              "name": "No Sauce",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "power_armor_upgrades",
+          "name": "Power Armor Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "reinforced_plating_extra_brahmin_patty",
+              "name": "Reinforced Plating: Extra Brahmin Patty",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "titanium_plating_extra_radstag_bacon",
+              "name": "Titanium Plating: Extra Radstag Bacon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "emergency_protocols_fried_egg",
+              "name": "Emergency Protocols: Fried Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "core_assembly_extra_selected_cheese",
+              "name": "Core Assembly: Extra Selected Cheese",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "reactive_plating_crispy_onions",
+              "name": "Reactive Plating: Crispy Onions",
+              "priceAdjustment": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brahmin_ribeye",
+      "name": "Brahmin Ribeye",
+      "description": "Flame-grilled ribeye with roasted garlic butter and hearty mashed potatoes.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 21.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "cooking_protocol",
+          "name": "Cooking Protocol",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "rare",
+              "name": "Rare",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium_rare",
+              "name": "Medium Rare",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium_well",
+              "name": "Medium Well",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "well_done",
+              "name": "Well Done",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "wasteland_seasoning",
+          "name": "Wasteland Seasoning",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "commonwealth_classic_garlic_butter",
+              "name": "Commonwealth Classic: Garlic Butter",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mojave_dust_smoky_southwestern_seasoning",
+              "name": "Mojave Dust: Smoky Southwestern Seasoning",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "atomic_heat_cajun_spices",
+              "name": "Atomic Heat: Cajun Spices",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pre_war_standard_salt_and_pepper",
+              "name": "Pre-War Standard: Salt and Pepper",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "survival_provisions",
+          "name": "Survival Provisions",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_brahmin_steak",
+              "name": "Extra Brahmin Steak",
+              "priceAdjustment": 6.0
+            },
+            {
+              "id": "glowing_fungus_mushrooms",
+              "name": "Glowing Fungus Mushrooms",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "scorched_onions",
+              "name": "Scorched Onions",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "extra_garlic_butter",
+              "name": "Extra Garlic Butter",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "extra_mashed_tatos",
+              "name": "Extra Mashed Tatos",
+              "priceAdjustment": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deathclaw_tenders",
+      "name": "Deathclaw Tenders",
+      "description": "Oversized crispy chicken tenders with a fiery wasteland spice blend.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 13.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "radiation_exposure",
+          "name": "Radiation Exposure",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "0_rad_no_added_heat",
+              "name": "0 RAD: No Added Heat",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "100_rad_mild",
+              "name": "100 RAD: Mild",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "300_rad_medium",
+              "name": "300 RAD: Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "600_rad_hot",
+              "name": "600 RAD: Hot",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "999_rad_extremely_hot",
+              "name": "999 RAD: Extremely Hot",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "emergency_supplies",
+          "name": "Emergency Supplies",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "purified_ranch",
+              "name": "Purified Ranch",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "nuka_cola_bbq",
+              "name": "Nuka-Cola BBQ",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "bunker_sauce",
+              "name": "Bunker Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "deathclaw_venom",
+              "name": "Deathclaw Venom",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_sauce",
+              "name": "No Sauce",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "mutation_enhancements",
+          "name": "Mutation Enhancements",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_deathclaw_tenders",
+              "name": "Extra Deathclaw Tenders",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "additional_dipping_sauce",
+              "name": "Additional Dipping Sauce (Purified Ranch if No Sauce Selected)",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "irradiated_cheddar",
+              "name": "Irradiated Cheddar",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "blast_zone_peppers",
+              "name": "Blast Zone Peppers",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cram_supreme",
+      "name": "Cram Supreme",
+      "description": "Grilled Cram luncheon meat, melted American cheese, pickles and tangy mustard on thick toasted bread.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 11.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "pre_war_bread_supply",
+          "name": "Pre-War Bread Supply",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "commonwealth_white",
+              "name": "Commonwealth White",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "vault_baked_sourdough",
+              "name": "Vault-Baked Sourdough",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "wasteland_rye",
+              "name": "Wasteland Rye",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "preserved_dairy",
+          "name": "Preserved Dairy",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "pre_war_american",
+              "name": "Pre-War American",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "irradiated_cheddar",
+              "name": "Irradiated Cheddar",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "vault_aged_swiss",
+              "name": "Vault-Aged Swiss",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "meltdown_jack",
+              "name": "Meltdown Jack",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_cheese",
+              "name": "No Cheese",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "stockpile_supplies",
+          "name": "Stockpile Supplies",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "double_cram",
+              "name": "Double Cram",
+              "priceAdjustment": 3.0
+            },
+            {
+              "id": "radstag_bacon",
+              "name": "Radstag Bacon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "deathclaw_egg",
+              "name": "Deathclaw Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_irradiated_cheddar",
+              "name": "Extra Irradiated Cheddar",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "scorched_onions",
+              "name": "Scorched Onions",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "extra_pickles",
+              "name": "Extra Pickles",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vault_dwellers_burger",
+      "name": "The Vault Dweller's Burger",
+      "description": "Build your ultimate wasteland burger with your choice of protein, bun, cheese, toppings, sauces and S.P.E.C.I.A.L. upgrades.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 10.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "protein",
+          "name": "Protein",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "brahmin_beef",
+              "name": "Brahmin Beef",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "cram",
+              "name": "Cram",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "radchicken",
+              "name": "Radchicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "crispy_radchicken",
+              "name": "Crispy Radchicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "deathclaw_patty",
+              "name": "Deathclaw Patty",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "vault_tec_synth_patty",
+              "name": "Vault-Tec Synth Patty",
+              "priceAdjustment": 1.5
+            }
+          ]
+        },
+        {
+          "id": "bun",
+          "name": "Bun",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "vault_baked_brioche",
+              "name": "Vault-Baked Brioche",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pre_war_classic",
+              "name": "Pre-War Classic",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "wasteland_pretzel",
+              "name": "Wasteland Pretzel",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "mutfruit_leaf_wrap",
+              "name": "Mutfruit Leaf Wrap",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "irradiated_cheddar",
+              "name": "Irradiated Cheddar",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pre_war_american",
+              "name": "Pre-War American",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "vault_aged_swiss",
+              "name": "Vault-Aged Swiss",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "meltdown_jack",
+              "name": "Meltdown Jack",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_cheese",
+              "name": "No Cheese",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "wasteland_toppings",
+          "name": "Wasteland toppings",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "vault_grown_greens",
+              "name": "Vault-Grown Greens",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "tato_slices",
+              "name": "Tato Slices",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pickled_pre_war_cucumbers",
+              "name": "Pickled Pre-War Cucumbers",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "rad_onions",
+              "name": "Rad Onions",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "scorched_onions",
+              "name": "Scorched Onions",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "blast_zone_peppers",
+              "name": "Blast Zone Peppers",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "shredded_mutfruit",
+              "name": "Shredded Mutfruit",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "signature_sauces",
+          "name": "Signature sauces",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "bunker_sauce",
+              "name": "Bunker Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "tato_ketchup",
+              "name": "Tato Ketchup",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "vault_tec_yellow",
+              "name": "Vault-Tec Yellow",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "purified_mayo",
+              "name": "Purified Mayo",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "nuka_cola_bbq",
+              "name": "Nuka-Cola BBQ",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "rad_sauce",
+              "name": "Rad Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "deathclaw_venom",
+              "name": "Deathclaw Venom",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sunset_glaze",
+              "name": "Sunset Glaze",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "s_p_e_c_i_a_l_upgrades",
+          "name": "S.P.E.C.I.A.L. upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "strength_extra_protein",
+              "name": "Strength - Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "perception_onion_rings",
+              "name": "Perception - Onion Rings",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "endurance_radstag_bacon",
+              "name": "Endurance - Radstag Bacon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "charisma_extra_cheddar",
+              "name": "Charisma - Extra Cheddar",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "intelligence_deathclaw_egg",
+              "name": "Intelligence - Deathclaw Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "agility_glowing_fungus",
+              "name": "Agility - Glowing Fungus",
+              "priceAdjustment": 1.25
+            },
+            {
+              "id": "luck_hash_brown",
+              "name": "Luck - Hash Brown",
+              "priceAdjustment": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fusion_core_fries",
+      "name": "Fusion Core Fries",
+      "description": "Golden fries loaded with molten cheddar, bacon and scallions.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 5.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "core_output",
+          "name": "Core Output",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "25_charge_light_cheese",
+              "name": "25% Charge: Light Cheese",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "50_charge_regular_cheese",
+              "name": "50% Charge: Regular Cheese",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "100_charge_extra_cheese",
+              "name": "100% Charge: Extra Cheese",
+              "priceAdjustment": 1.0
+            }
+          ]
+        },
+        {
+          "id": "energy_upgrades",
+          "name": "Energy Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_radstag_bacon",
+              "name": "Extra Radstag Bacon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "scorched_onions",
+              "name": "Scorched Onions",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "blast_zone_peppers",
+              "name": "Blast Zone Peppers",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "rad_sauce",
+              "name": "Rad Sauce",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "extra_fries",
+              "name": "Extra Fries",
+              "priceAdjustment": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rad_rings",
+      "name": "Rad Rings",
+      "description": "Thick-cut crispy battered onion rings with a vibrant green herb dipping sauce.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "radiation_infused_dip",
+          "name": "Radiation-Infused Dip",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "rad_sauce_green_jalapeno_sauce",
+              "name": "Rad Sauce: Green Jalapeno Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "purified_ranch",
+              "name": "Purified Ranch",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "bunker_sauce",
+              "name": "Bunker Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "deathclaw_venom",
+              "name": "Deathclaw Venom",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_sauce",
+              "name": "No Sauce",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "additional_provisions",
+          "name": "Additional Provisions",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_rad_rings",
+              "name": "Extra Rad Rings",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "extra_dipping_sauce",
+              "name": "Extra Dipping Sauce (Purified Ranch if No Sauce Selected)",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "irradiated_cheddar_dip",
+              "name": "Irradiated Cheddar Dip",
+              "priceAdjustment": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blamco_deluxe",
+      "name": "BlamCo Deluxe",
+      "description": "Creamy macaroni and cheese with a golden toasted breadcrumb crust.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 6.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "blamco_formula",
+          "name": "BlamCo Formula",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "original_pre_war_recipe_classic_cheddar",
+              "name": "Original Pre-War Recipe: Classic Cheddar",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "atomic_edition_spicy_pepper_jack",
+              "name": "Atomic Edition: Spicy Pepper Jack",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "executive_edition_cheddar_and_swiss_blend",
+              "name": "Executive Edition: Cheddar and Swiss Blend",
+              "priceAdjustment": 1.0
+            }
+          ]
+        },
+        {
+          "id": "deluxe_ration_upgrades",
+          "name": "Deluxe Ration Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "diced_cram",
+              "name": "Diced Cram",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "radstag_bacon",
+              "name": "Radstag Bacon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "extra_irradiated_cheddar",
+              "name": "Extra Irradiated Cheddar",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "blast_zone_peppers",
+              "name": "Blast Zone Peppers",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "extra_breadcrumb_crust",
+              "name": "Extra Breadcrumb Crust",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glowing_fungus_bites",
+      "name": "Glowing Fungus Bites",
+      "description": "Crispy breaded mushrooms with vibrant green garlic-herb sauce.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 5.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "botanical_treatment",
+          "name": "Botanical Treatment",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "commonwealth_herbs_garlic_and_herbs",
+              "name": "Commonwealth Herbs: Garlic and Herbs",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "atomic_spice_cajun_seasoning",
+              "name": "Atomic Spice: Cajun Seasoning",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "vault_grown_classic_salt_and_pepper",
+              "name": "Vault-Grown Classic: Salt and Pepper",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "dipping_solution",
+          "name": "Dipping Solution",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "glowing_garlic_sauce",
+              "name": "Glowing Garlic Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "purified_ranch",
+              "name": "Purified Ranch",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "rad_sauce",
+              "name": "Rad Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_sauce",
+              "name": "No Sauce",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "harvest_enhancements",
+          "name": "Harvest Enhancements",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_glowing_fungus",
+              "name": "Extra Glowing Fungus",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "irradiated_cheddar",
+              "name": "Irradiated Cheddar",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "extra_dipping_solution",
+              "name": "Extra Dipping Solution (Purified Ranch if No Sauce Selected)",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfectly_preserved_pie",
+      "name": "Perfectly Preserved Pie",
+      "description": "A pristine slice of creamy cheesecake pie with sweet strawberry topping.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 8.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "port_a_diner_presentation",
+          "name": "Port-A-Diner Presentation",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "factory_original_strawberry_topping",
+              "name": "Factory Original: Strawberry Topping",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mutfruit_edition_apple_topping",
+              "name": "Mutfruit Edition: Apple Topping",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pristine_condition_no_topping",
+              "name": "Pristine Condition: No Topping",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "preservation_enhancements",
+          "name": "Preservation Enhancements",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "cryogenic_cream",
+              "name": "Cryogenic Cream",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_fruit_topping",
+              "name": "Extra Fruit Topping (Strawberry if No Topping Selected)",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "pre_war_whipped_cream",
+              "name": "Pre-War Whipped Cream",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mini_nuke_sundae",
+      "name": "Mini Nuke Sundae",
+      "description": "Warm chocolate brownie, vanilla ice cream, hot fudge and a mountain of whipped cream.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 8.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "warhead_payload",
+          "name": "Warhead Payload",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "vault_vanilla",
+              "name": "Vault Vanilla",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "chocolate_fallout",
+              "name": "Chocolate Fallout",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mutfruit_strawberry",
+              "name": "Mutfruit Strawberry",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "detonation_payload",
+          "name": "Detonation Payload",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "mirv_upgrade_extra_ice_cream_scoop",
+              "name": "MIRV Upgrade: Extra Ice Cream Scoop",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "double_yield_extra_brownie",
+              "name": "Double Yield: Extra Brownie",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "nuclear_fallout_chocolate_cookie_crumbs",
+              "name": "Nuclear Fallout: Chocolate Cookie Crumbs",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "mushroom_cloud_extra_whipped_cream",
+              "name": "Mushroom Cloud: Extra Whipped Cream",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "molten_core_hot_fudge",
+              "name": "Molten Core: Hot Fudge",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "golden_fallout_caramel",
+              "name": "Golden Fallout: Caramel",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fancy_lads_deluxe",
+      "name": "Fancy Lads Deluxe",
+      "description": "Golden cream-filled snack cakes with vanilla icing and powdered sugar.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 6.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "pre_war_glaze",
+          "name": "Pre-War Glaze",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "factory_vanilla",
+              "name": "Factory Vanilla",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "chocolate_reserve",
+              "name": "Chocolate Reserve",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "golden_caramel",
+              "name": "Golden Caramel",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_glaze",
+              "name": "No Glaze",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweet_ration_extras",
+          "name": "Sweet Ration Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_fancy_lad_cake",
+              "name": "Extra Fancy Lad Cake",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "powdered_sugar_fallout",
+              "name": "Powdered Sugar Fallout",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "pre_war_whipped_cream",
+              "name": "Pre-War Whipped Cream",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "cryogenic_cream",
+              "name": "Cryogenic Cream",
+              "priceAdjustment": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuka_cola",
+      "name": "Nuka-Cola",
+      "description": "The iconic pre-war carbonated cola.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 3.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "nuka_cola_quantum",
+      "name": "Nuka-Cola Quantum",
+      "description": "Brilliant blue, sweet and tangy berry-citrus soda.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 5.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "sunset_sarsaparilla",
+      "name": "Sunset Sarsaparilla",
+      "description": "Old-fashioned sarsaparilla with a smooth vanilla finish.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 3.99,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "radaway_refresher",
+      "name": "RadAway Refresher",
+      "description": "Orange, pineapple and lemon fruit refresher served in medical supply-inspired beverage packaging.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "purification_formula",
+          "name": "Purification Formula",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "standard_issue_orange_pineapple_and_lemon",
+              "name": "Standard Issue: Orange, Pineapple and Lemon",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mutfruit_infusion_apple_and_citrus",
+              "name": "Mutfruit Infusion: Apple and Citrus",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mojave_citrus_orange_and_lime",
+              "name": "Mojave Citrus: Orange and Lime",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "quantum_berry_blue_raspberry_and_lemon",
+              "name": "Quantum Berry: Blue Raspberry and Lemon",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "cryogenic_level",
+          "name": "Cryogenic Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "room_temperature",
+              "name": "Room Temperature",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "standard_ice",
+              "name": "Standard Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "maximum_cooling",
+              "name": "Maximum Cooling",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweetener_dosage",
+          "name": "Sweetener Dosage",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "low",
+              "name": "Low",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "standard",
+              "name": "Standard",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "high",
+              "name": "High",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "formula_enhancements",
+          "name": "Formula Enhancements",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_fruit_infusion",
+              "name": "Extra Fruit Infusion",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "mutfruit_syrup",
+              "name": "Mutfruit Syrup",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "quantum_berry_syrup",
+              "name": "Quantum Berry Syrup",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vault_111_milkshake",
+      "name": "Vault 111 Milkshake",
+      "description": "Cryogenically cold, thick and creamy customizable milkshake.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 5.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "cryogenic_flavor_module",
+          "name": "Cryogenic Flavor Module",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "vault_vanilla",
+              "name": "Vault Vanilla",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "chocolate_fallout",
+              "name": "Chocolate Fallout",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mutfruit_strawberry",
+              "name": "Mutfruit Strawberry",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "nuka_cola_float",
+              "name": "Nuka-Cola Float",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "quantum_berry",
+              "name": "Quantum Berry",
+              "priceAdjustment": 0.75
+            }
+          ]
+        },
+        {
+          "id": "cryogenic_consistency",
+          "name": "Cryogenic Consistency",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "partial_thaw_thin",
+              "name": "Partial Thaw: Thin",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "standard_suspension_regular",
+              "name": "Standard Suspension: Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "deep_freeze_extra_thick",
+              "name": "Deep Freeze: Extra Thick",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "vault_tec_enhancements",
+          "name": "Vault-Tec Enhancements",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_cryogenic_cream",
+              "name": "Extra Cryogenic Cream",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "fancy_lads_crumbles",
+              "name": "Fancy Lads Crumbles",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "chocolate_fallout",
+              "name": "Chocolate Fallout",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "golden_caramel",
+              "name": "Golden Caramel",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "pre_war_whipped_cream",
+              "name": "Pre-War Whipped Cream",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "quantum_syrup",
+              "name": "Quantum Syrup",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purified_water",
+      "name": "Purified Water",
+      "description": "Clean drinking water, one of the wasteland's most valuable commodities.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 1.49,
+      "available": true,
+      "customizations": []
+    }
+  ]
+}

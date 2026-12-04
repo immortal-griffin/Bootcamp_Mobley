@@ -41,6 +41,11 @@ public class CheckpointGUI {
                     "night_city_noodles_menu.json"
             );
 
+            registerMenu(
+                    menus,
+                    "atomic_bites_menu.json"
+            );
+
             CheckpointFrame frame =
                     new CheckpointFrame(menus);
 
