@@ -1,0 +1,976 @@
+{
+  "schemaVersion": 1,
+  "restaurant": {
+    "id": "night_city_noodles",
+    "name": "Night City Noodles",
+    "currency": "USD"
+  },
+  "menuItems": [
+    {
+      "id": "afterlife_ramen",
+      "name": "Afterlife Ramen",
+      "description": "Rich tonkotsu pork broth, ramen noodles, braised pork, marinated egg and scallions.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 15.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "protein",
+          "name": "Protein",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "braised_pork",
+              "name": "Braised Pork",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "grilled_chicken",
+              "name": "Grilled Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "roasted_beef",
+              "name": "Roasted Beef",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "spice_level",
+          "name": "Spice Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "mild",
+              "name": "Mild",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "hot",
+              "name": "Hot",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_hot",
+              "name": "Extra Hot",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extra_toppings",
+          "name": "Extra Toppings",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_protein",
+              "name": "Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "extra_noodles",
+              "name": "Extra Noodles",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "marinated_egg",
+              "name": "Marinated Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "bamboo_shoots",
+              "name": "Bamboo Shoots",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "nori",
+              "name": "Nori",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "chili_oil",
+              "name": "Chili Oil",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blackwall_inferno",
+      "name": "Blackwall Inferno",
+      "description": "An intense black garlic and chili ramen with roasted beef and fiery red broth.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 17.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "protein",
+          "name": "Protein",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "roasted_beef",
+              "name": "Roasted Beef",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "braised_pork",
+              "name": "Braised Pork",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "grilled_chicken",
+              "name": "Grilled Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "heat_level",
+          "name": "Heat Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "breach_medium",
+              "name": "Breach (Medium)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "overload_hot",
+              "name": "Overload (Hot)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "blackwall_extra_hot",
+              "name": "Blackwall (Extra Hot)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "beyond_the_wall_extreme",
+              "name": "Beyond the Wall (Extreme)",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extra_toppings",
+          "name": "Extra Toppings",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_protein",
+              "name": "Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "extra_noodles",
+              "name": "Extra Noodles",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "marinated_egg",
+              "name": "Marinated Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "roasted_garlic",
+              "name": "Roasted Garlic",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "chili_oil",
+              "name": "Chili Oil",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dms_edgerunner_noodles",
+      "name": "DM's Edgerunner Noodles",
+      "description": "Wok-fried noodles tossed with glazed chicken, crisp vegetables and toasted sesame. A street-food favorite worthy of a Night City legend.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 14.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "protein",
+          "name": "Protein",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "glazed_chicken",
+              "name": "Glazed Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "braised_pork",
+              "name": "Braised Pork",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "roasted_beef",
+              "name": "Roasted Beef",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Sauce",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "signature_teriyaki",
+              "name": "Signature Teriyaki",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_chili",
+              "name": "Sweet Chili",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "spicy_garlic",
+              "name": "Spicy Garlic",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sesame_soy",
+              "name": "Sesame Soy",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_protein",
+              "name": "Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "extra_noodles",
+              "name": "Extra Noodles",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "extra_vegetables",
+              "name": "Extra Vegetables",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "fried_egg",
+              "name": "Fried Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_sauce",
+              "name": "Extra Sauce",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arasaka_executive_bowl",
+      "name": "Arasaka Executive Bowl",
+      "description": "Premium sliced steak served over seasoned rice with mushrooms and a savory soy glaze.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 21.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "doneness",
+          "name": "Doneness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "rare",
+              "name": "Rare",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium_rare",
+              "name": "Medium Rare",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium_well",
+              "name": "Medium Well",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "well_done",
+              "name": "Well Done",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sauce",
+          "name": "Sauce",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "signature_soy_glaze",
+              "name": "Signature Soy Glaze",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "black_garlic_sauce",
+              "name": "Black Garlic Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "teriyaki_glaze",
+              "name": "Teriyaki Glaze",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_sauce",
+              "name": "No Sauce",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_steak",
+              "name": "Extra Steak",
+              "priceAdjustment": 6.0
+            },
+            {
+              "id": "extra_rice",
+              "name": "Extra Rice",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_mushrooms",
+              "name": "Extra Mushrooms",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "fried_egg",
+              "name": "Fried Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_sauce",
+              "name": "Extra Sauce",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chrome_gyoza",
+      "name": "Chrome Gyoza",
+      "description": "Crispy pan-seared dumplings with a ginger-soy dipping sauce.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 6.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "dipping_sauce",
+          "name": "Dipping Sauce",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "ginger_soy",
+              "name": "Ginger Soy",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_chili",
+              "name": "Sweet Chili",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "spicy_garlic",
+              "name": "Spicy Garlic",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_sauce",
+              "name": "No Sauce",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tyger_claw_skewers",
+      "name": "Tyger Claw Skewers",
+      "description": "Grilled chicken skewers coated in a spicy sweet chili glaze.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 7.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "glaze",
+          "name": "Glaze",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "sweet_chili",
+              "name": "Sweet Chili",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "teriyaki",
+              "name": "Teriyaki",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "spicy_garlic",
+              "name": "Spicy Garlic",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "overclock_fries",
+      "name": "Overclock Fries",
+      "description": "Crispy fries loaded with spicy mayo, sesame and scallions.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 5.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_spicy_mayo",
+              "name": "Extra Spicy Mayo",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "extra_scallions",
+              "name": "Extra Scallions",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "melted_cheese",
+              "name": "Melted Cheese",
+              "priceAdjustment": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streetkid_bao",
+      "name": "Streetkid Bao",
+      "description": "Soft steamed buns stuffed with glazed pork and pickled vegetables.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 6.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "filling",
+          "name": "Filling",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "glazed_pork",
+              "name": "Glazed Pork",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "teriyaki_chicken",
+              "name": "Teriyaki Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "braindance_mochi",
+      "name": "Braindance Mochi",
+      "description": "A colorful assortment of mochi ice cream with contrasting flavors.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 6.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "flavor_collection",
+          "name": "Flavor Collection",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "mixed_flavors",
+              "name": "Mixed Flavors",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "strawberry",
+              "name": "Strawberry",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "matcha",
+              "name": "Matcha",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mango",
+              "name": "Mango",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "chocolate",
+              "name": "Chocolate",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glitch_cheesecake",
+      "name": "Glitch Cheesecake",
+      "description": "Matcha cheesecake with a black sesame crust and berry drizzle.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 7.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "berry_drizzle",
+          "name": "Berry Drizzle",
+          "required": false,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "regular_drizzle",
+              "name": "Regular Drizzle",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_drizzle",
+              "name": "Extra Drizzle",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyberpsycho_lava_cake",
+      "name": "Cyberpsycho Lava Cake",
+      "description": "Dark chocolate cake with an erupting molten chocolate center, finished with a golden salted caramel drizzle.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 8.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "salted_caramel",
+          "name": "Salted Caramel",
+          "required": false,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "regular_caramel",
+              "name": "Regular Caramel",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_caramel",
+              "name": "Extra Caramel",
+              "priceAdjustment": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nicola",
+      "name": "NiCola",
+      "description": "A sweet, carbonated cola inspired by Night City's iconic beverage. Served canned.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 3.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "chromanticore",
+      "name": "Chromanticore",
+      "description": "A vibrant citrus energy drink. Served canned.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "sandevistan_rush",
+      "name": "Sandevistan Rush",
+      "description": "Electric-blue raspberry and lime soda.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 5.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "none",
+              "name": "None",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_lime",
+              "name": "Extra Lime",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "blue_raspberry_syrup",
+              "name": "Blue Raspberry Syrup",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neon_boba",
+      "name": "Neon Boba",
+      "description": "Customizable milk tea with tapioca pearls and flavored syrups.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 5.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "flavor",
+          "name": "Flavor",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "classic_milk_tea",
+              "name": "Classic Milk Tea",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "taro",
+              "name": "Taro",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "matcha",
+              "name": "Matcha",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "strawberry",
+              "name": "Strawberry",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "none",
+              "name": "None",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_tapioca",
+              "name": "Extra Tapioca",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "popping_boba",
+              "name": "Popping Boba",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "flavored_syrup",
+              "name": "Flavored Syrup",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netrunner_cold_brew",
+      "name": "NetRunner Cold Brew",
+      "description": "Strong cold-brew coffee for those long nights in cyberspace.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "milk",
+          "name": "Milk",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "black",
+              "name": "Black",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "whole_milk",
+              "name": "Whole Milk",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "oat_milk",
+              "name": "Oat Milk",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "almond_milk",
+              "name": "Almond Milk",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "unsweetened",
+              "name": "Unsweetened",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": "Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_espresso_shot",
+              "name": "Extra Espresso Shot",
+              "priceAdjustment": 1.25
+            },
+            {
+              "id": "vanilla_syrup",
+              "name": "Vanilla Syrup",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "caramel_syrup",
+              "name": "Caramel Syrup",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water_bottle",
+      "name": "Water Bottle",
+      "description": "Chilled bottled water. Even mercenaries need to stay hydrated.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 1.49,
+      "available": true,
+      "customizations": []
+    }
+  ]
+}

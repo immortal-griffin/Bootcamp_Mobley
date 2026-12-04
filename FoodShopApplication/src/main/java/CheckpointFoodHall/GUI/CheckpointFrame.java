@@ -1,21 +1,31 @@
 package CheckpointFoodHall.GUI;
 
 import CheckpointFoodHall.Models.RestaurantMenu;
+import CheckpointFoodHall.Models.Order;
 
 import javax.swing.*;
 import java.awt.*;
-import CheckpointFoodHall.Models.Order;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 public class CheckpointFrame extends JFrame {
 
     private final CardLayout cardLayout;
     private final JPanel contentPanel;
+
     private final Order order = new Order();
+
+    private final Map<String, RestaurantMenu> menus;
+
+    private final Map<String, RestaurantPanel> restaurantPanels =
+            new LinkedHashMap<>();
+
     private HomePanel homePanel;
-    private CraftingTablePanel craftingTablePanel;
     private LoadoutPanel loadoutPanel;
 
-    public CheckpointFrame(RestaurantMenu menu) {
+    public CheckpointFrame(Map<String, RestaurantMenu> menus) {
+
+        this.menus = new LinkedHashMap<>(menus);
 
         setTitle("Checkpoint | Refuel for your next adventure");
 
@@ -32,29 +42,83 @@ public class CheckpointFrame extends JFrame {
 
         setContentPane(contentPanel);
 
-        initializeScreens(menu);
+        initializeScreens();
     }
 
     public Order getOrder() {
+
         return order;
     }
 
-    private void initializeScreens(RestaurantMenu menu) {
+    public boolean isRestaurantAvailable(String restaurantId) {
+
+        return menus.containsKey(restaurantId);
+    }
+
+    private void initializeScreens() {
 
         homePanel = new HomePanel(this);
-
-        craftingTablePanel =
-                new CraftingTablePanel(this, menu);
 
         loadoutPanel = new LoadoutPanel(this);
 
         addScreen("HOME", homePanel);
-
-        addScreen("CRAFTING_TABLE", craftingTablePanel);
-
         addScreen("LOADOUT", loadoutPanel);
 
+        for (RestaurantMenu menu : menus.values()) {
+
+            String restaurantId =
+                    menu.getRestaurant().getId();
+
+            String screenName =
+                    getRestaurantScreenName(restaurantId);
+
+            RestaurantPanel restaurantPanel =
+                    new RestaurantPanel(this, menu);
+
+            restaurantPanels.put(
+                    screenName,
+                    restaurantPanel
+            );
+
+            addScreen(
+                    screenName,
+                    restaurantPanel
+            );
+        }
+
         showScreen("HOME");
+    }
+
+    private String getRestaurantScreenName(
+            String restaurantId) {
+
+        return switch (restaurantId) {
+
+            case "the_crafting_table" -> "CRAFTING_TABLE";
+
+            case "night_city_noodles" -> "NIGHT_CITY_NOODLES";
+
+            case "atomic_bites" -> "ATOMIC_BITES";
+
+            case "poke_pantry" -> "POKE_PANTRY";
+
+            case "the_great_hall" -> "GREAT_HALL";
+
+            default -> restaurantId.toUpperCase(
+                    java.util.Locale.ROOT
+            );
+        };
+    }
+
+    public void openRestaurant(String restaurantId) {
+
+        if (!isRestaurantAvailable(restaurantId)) {
+            return;
+        }
+
+        showScreen(
+                getRestaurantScreenName(restaurantId)
+        );
     }
 
     public void addScreen(String name, JPanel panel) {
@@ -68,13 +132,19 @@ public class CheckpointFrame extends JFrame {
 
             loadoutPanel.refreshLoadout();
 
-        } else if ("CRAFTING_TABLE".equals(name)) {
-
-            craftingTablePanel.refreshLoadoutButton();
-
         } else if ("HOME".equals(name)) {
 
             homePanel.refreshLoadoutButton();
+
+        } else {
+
+            RestaurantPanel restaurantPanel =
+                    restaurantPanels.get(name);
+
+            if (restaurantPanel != null) {
+
+                restaurantPanel.refreshLoadoutButton();
+            }
         }
 
         cardLayout.show(contentPanel, name);

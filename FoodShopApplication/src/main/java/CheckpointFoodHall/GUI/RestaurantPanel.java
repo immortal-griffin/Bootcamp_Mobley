@@ -12,26 +12,16 @@ import java.awt.event.ComponentAdapter;
 import java.awt.event.ComponentEvent;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.Locale;
 
-public class CraftingTablePanel extends JPanel {
-
-    private static final Color EMERALD =
-            new Color(130, 173, 100);
-
-    private static final Color GRADIENT_START =
-            new Color(32, 61, 43);
-
-    private static final Color GRADIENT_MIDDLE =
-            CheckpointTheme.BACKGROUND;
-
-    private static final Color GRADIENT_END =
-            new Color(57, 43, 26);
+public class RestaurantPanel extends JPanel {
 
     private static final int MAX_CONTENT_WIDTH = 1100;
 
     private final CheckpointFrame frame;
     private final RestaurantMenu menu;
     private final Order order;
+    private final RestaurantTheme theme;
 
     private final Map<String, JButton> categoryButtons =
             new LinkedHashMap<>();
@@ -44,13 +34,14 @@ public class CraftingTablePanel extends JPanel {
 
     private String activeCategory = "ALL";
 
-    public CraftingTablePanel(
+    public RestaurantPanel(
             CheckpointFrame frame,
             RestaurantMenu menu) {
 
         this.frame = frame;
         this.menu = menu;
         this.order = frame.getOrder();
+        this.theme = RestaurantThemes.getTheme(menu.getRestaurant().getId());
 
         setLayout(new BorderLayout());
 
@@ -198,9 +189,9 @@ public class CraftingTablePanel extends JPanel {
         );
 
         GradientPanel centeredContent = new GradientPanel(
-                GRADIENT_START,
-                GRADIENT_MIDDLE,
-                GRADIENT_END
+                theme.getGradientStart(),
+                theme.getGradientMiddle(),
+                theme.getGradientEnd()
         );
 
         centeredContent.setLayout(
@@ -328,8 +319,7 @@ public class CraftingTablePanel extends JPanel {
 
         restaurantArtwork =
                 new ResponsiveImagePanel(
-                        "/images/restaurants/"
-                                + "crafting_table.jpg"
+                        theme.getBannerPath()
                 );
 
         restaurantArtwork.setPreferredSize(
@@ -344,11 +334,11 @@ public class CraftingTablePanel extends JPanel {
 
             JLabel fallback =
                     CheckpointTheme.createLabel(
-                            "THE CRAFTING TABLE",
+                            menu.getRestaurant().getName().toUpperCase(Locale.ROOT),
                             CheckpointTheme.TITLE_FONT
                     );
 
-            fallback.setForeground(EMERALD);
+            fallback.setForeground(theme.getAccentColor());
 
             fallback.setHorizontalAlignment(
                     SwingConstants.CENTER
@@ -362,7 +352,7 @@ public class CraftingTablePanel extends JPanel {
 
         JPanel accent = new JPanel();
 
-        accent.setBackground(EMERALD);
+        accent.setBackground(theme.getAccentColor());
 
         accent.setPreferredSize(
                 new Dimension(0, 4)
@@ -398,33 +388,37 @@ public class CraftingTablePanel extends JPanel {
         );
 
         JLabel name = CheckpointTheme.createLabel(
-                "The Crafting Table",
+                menu.getRestaurant().getName(),
                 new Font("Segoe UI", Font.BOLD, 36)
         );
 
         JLabel tagline = CheckpointTheme.createLabel(
-                "AN ADVENTURER'S EATERY",
+                theme.getTagline().toUpperCase(Locale.ROOT),
                 new Font("Segoe UI", Font.BOLD, 14)
         );
 
-        tagline.setForeground(EMERALD);
+        tagline.setForeground(theme.getAccentColor());
 
-        JLabel description =
-                CheckpointTheme.createLabel(
-                        "Crafted for hungry adventurers.",
-                        CheckpointTheme.BODY_FONT
-                );
+        JTextArea description = new JTextArea(theme.getDescription());
+        description.setFont(CheckpointTheme.BODY_FONT);
+        description.setOpaque(false);
+        description.setEditable(false);
+        description.setFocusable(false);
+        description.setLineWrap(true);
+        description.setWrapStyleWord(true);
+        description.setRows(2);
+        description.setAlignmentX(Component.LEFT_ALIGNMENT);
 
         description.setForeground(
                 CheckpointTheme.MUTED_TEXT
         );
 
         JLabel status = CheckpointTheme.createLabel(
-                "NOW SERVING  |  Minecraft-inspired cuisine",
+                "NOW SERVING",
                 new Font("Segoe UI", Font.BOLD, 13)
         );
 
-        status.setForeground(EMERALD);
+        status.setForeground(theme.getAccentColor());
 
         information.add(name);
 
@@ -499,7 +493,7 @@ public class CraftingTablePanel extends JPanel {
 
             button.setBackground(
                     selected
-                            ? EMERALD
+                            ? theme.getAccentColor()
                             : CheckpointTheme.SURFACE_LIGHT
             );
 
@@ -624,7 +618,7 @@ public class CraftingTablePanel extends JPanel {
                         CheckpointTheme.HEADING_FONT
                 );
 
-        sectionTitle.setForeground(EMERALD);
+        sectionTitle.setForeground(theme.getAccentColor());
 
         JLabel sectionSubtitle =
                 CheckpointTheme.createLabel(
@@ -792,7 +786,7 @@ public class CraftingTablePanel extends JPanel {
                             )
                     );
 
-            customizable.setForeground(EMERALD);
+            customizable.setForeground(theme.getAccentColor());
 
             information.add(
                     Box.createVerticalStrut(8)
@@ -833,9 +827,7 @@ public class CraftingTablePanel extends JPanel {
 
         ResponsiveImagePanel foodArtwork =
                 new ResponsiveImagePanel(
-                        "/images/food/crafting_table/"
-                                + item.getId()
-                                + ".jpg"
+                        theme.getFoodArtworkPath(item.getId())
                 );
 
         foodArtwork.setPreferredSize(
@@ -916,18 +908,18 @@ public class CraftingTablePanel extends JPanel {
         );
 
         JLabel title = CheckpointTheme.createLabel(
-                "THE CRAFTING TABLE",
+                menu.getRestaurant().getName().toUpperCase(Locale.ROOT),
                 CheckpointTheme.HEADING_FONT
         );
 
-        title.setForeground(EMERALD);
+        title.setForeground(theme.getAccentColor());
 
         title.setAlignmentX(
                 Component.CENTER_ALIGNMENT
         );
 
         JLabel tagline = CheckpointTheme.createLabel(
-                "Every great adventure begins with a good meal.",
+                theme.getTagline(),
                 CheckpointTheme.BODY_FONT
         );
 

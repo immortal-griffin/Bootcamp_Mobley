@@ -239,16 +239,12 @@ public class CheckoutDialog extends JDialog {
     }
 
     private String getFoodArtworkPath(OrderItem item) {
-        String folder = switch (item.getRestaurantId()) {
-            case "the_crafting_table" -> "crafting_table";
-            case "night_city_noodles" -> "night_city_noodles";
-            case "atomic_bites" -> "atomic_bites";
-            case "poke_pantry" -> "poke_pantry";
-            case "the_great_hall" -> "great_hall";
-            default -> item.getRestaurantId();
-        };
-        return "/images/food/" + folder + "/"
-                + item.getMenuItem().getId() + ".jpg";
+
+        return RestaurantThemes
+                .getTheme(item.getRestaurantId())
+                .getFoodArtworkPath(
+                        item.getMenuItem().getId()
+                );
     }
 
     // Individual order review card

@@ -17,6 +17,14 @@ public class HomePanel extends JPanel {
     private JTextField searchField;
     private JButton loadoutButton;
 
+    private final String[] restaurantIds = {
+            "the_crafting_table",
+            "night_city_noodles",
+            "atomic_bites",
+            "poke_pantry",
+            "the_great_hall"
+    };
+
     private final String[] restaurantNames = {
             "The Crafting Table",
             "Night City Noodles",
@@ -574,6 +582,9 @@ public class HomePanel extends JPanel {
             int index,
             int cardWidth) {
 
+        String restaurantId = restaurantIds[index];
+        boolean available = frame.isRestaurantAvailable(restaurantId);
+
         JPanel card = new JPanel(
                 new BorderLayout()
         );
@@ -689,7 +700,7 @@ public class HomePanel extends JPanel {
         );
 
         JLabel status = CheckpointTheme.createLabel(
-                index == 0
+                available
                         ? "NOW SERVING"
                         : "COMING SOON",
                 new Font(
@@ -700,7 +711,7 @@ public class HomePanel extends JPanel {
         );
 
         status.setForeground(
-                index == 0
+                available
                         ? CheckpointTheme.SUCCESS
                         : CheckpointTheme.MUTED_TEXT
         );
@@ -746,7 +757,7 @@ public class HomePanel extends JPanel {
 
         JButton viewMenuButton =
                 CheckpointTheme.createButton(
-                        index == 0
+                        available
                                 ? "Explore Menu"
                                 : "Coming Soon"
                 );
@@ -755,10 +766,10 @@ public class HomePanel extends JPanel {
                 Component.LEFT_ALIGNMENT
         );
 
-        if (index == 0) {
+        if (available) {
 
             viewMenuButton.addActionListener(
-                    e -> frame.showScreen("CRAFTING_TABLE")
+                    e -> frame.openRestaurant(restaurantId)
             );
 
         } else {

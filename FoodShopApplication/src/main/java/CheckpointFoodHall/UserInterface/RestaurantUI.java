@@ -1,4 +1,4 @@
-package CheckpointFoodHall.TheCraftingTable;
+package CheckpointFoodHall.UserInterface;
 
 import CheckpointFoodHall.Models.RestaurantMenu;
 import CheckpointFoodHall.Menu.MenuItem;
@@ -17,9 +17,10 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Locale;
 import java.util.Scanner;
 
-public class CraftingTableUI {
+public class RestaurantUI {
 
     private final Scanner scanner;
     private final RestaurantMenu menu;
@@ -29,7 +30,7 @@ public class CraftingTableUI {
     private final ReceiptPrinter receiptPrinter = new ReceiptPrinter();
     private final ReceiptFileManager receiptFileManager = new ReceiptFileManager();
 
-    public CraftingTableUI(Scanner scanner,
+    public RestaurantUI(Scanner scanner,
                            RestaurantMenu menu,
                            Order order) {
 
@@ -41,15 +42,12 @@ public class CraftingTableUI {
 
     public void start() {
 
-        // Clear the leftover newline from the main menu input.
-        scanner.nextLine();
-
         boolean browsing = true;
 
         while (browsing) {
 
             System.out.println("\n==================================");
-            System.out.println("       " + menu.getRestaurant().getName().toUpperCase());
+            System.out.println("       " + menu.getRestaurant().getName().toUpperCase(Locale.ROOT));
             System.out.println("==================================");
             System.out.println("1. Main Dishes");
             System.out.println("2. Side Dishes");
@@ -590,6 +588,8 @@ public class CraftingTableUI {
 
         for (OrderItem item : order.getItems()) {
 
+            System.out.println("\nRestaurant: " + item.getRestaurantName());
+
             System.out.println(
                     item.getQuantity() + " x "
                             + item.getMenuItem().getName()
@@ -609,6 +609,17 @@ public class CraftingTableUI {
 
         System.out.println("----------------------------------------");
 
+        for (Map.Entry<String, List<OrderItem>> entry
+                : order.getItemsByRestaurant().entrySet()) {
+
+            System.out.println(
+                    entry.getValue().get(0).getRestaurantName()
+                            + " subtotal: $"
+                            + order.getRestaurantSubtotal(entry.getKey())
+            );
+        }
+
+        System.out.println("Restaurants: " + order.getRestaurantCount());
         System.out.println("Total Items: " + order.getTotalQuantity());
         System.out.println("ORDER TOTAL: $" + order.getTotal());
 

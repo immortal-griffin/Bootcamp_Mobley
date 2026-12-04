@@ -18,8 +18,7 @@ import java.util.Map;
 
 public class CustomizationDialog extends JDialog {
 
-    private static final Color EMERALD =
-            new Color(130, 173, 100);
+    private final RestaurantTheme theme;
 
     private final RestaurantInfo restaurant;
     private final MenuItem menuItem;
@@ -55,6 +54,7 @@ public class CustomizationDialog extends JDialog {
 
         this.restaurant = restaurant;
         this.menuItem = menuItem;
+        this.theme = RestaurantThemes.getTheme(restaurant.getId());
 
         setSize(680, 850);
 
@@ -217,7 +217,7 @@ public class CustomizationDialog extends JDialog {
                 new Font("Segoe UI", Font.BOLD, 14)
         );
 
-        brand.setForeground(EMERALD);
+        brand.setForeground(theme.getAccentColor());
 
         JButton closeButton =
                 CheckpointTheme.createButton("X");
@@ -246,9 +246,9 @@ public class CustomizationDialog extends JDialog {
     private JScrollPane createScrollableContent() {
 
         GradientPanel content = new GradientPanel(
-                new Color(32, 61, 43),
-                CheckpointTheme.BACKGROUND,
-                new Color(57, 43, 26)
+                theme.getGradientStart(),
+                theme.getGradientMiddle(),
+                theme.getGradientEnd()
         );
 
         content.setLayout(
@@ -522,7 +522,7 @@ public class CustomizationDialog extends JDialog {
 
         instructions.setForeground(
                 group.isRequired()
-                        ? EMERALD
+                        ? theme.getAccentColor()
                         : CheckpointTheme.MUTED_TEXT
         );
 
@@ -1035,14 +1035,7 @@ public class CustomizationDialog extends JDialog {
     }
 
     private String getFoodArtworkPath() {
-        String folder = switch (restaurant.getId()) {
-            case "the_crafting_table" -> "crafting_table";
-            case "night_city_noodles" -> "night_city_noodles";
-            case "atomic_bites" -> "atomic_bites";
-            case "poke_pantry" -> "poke_pantry";
-            case "the_great_hall" -> "great_hall";
-            default -> restaurant.getId();
-        };
-        return "/images/food/" + folder + "/" + menuItem.getId() + ".jpg";
+
+        return theme.getFoodArtworkPath(menuItem.getId());
     }
 }
