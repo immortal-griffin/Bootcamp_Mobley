@@ -1,0 +1,41 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+NIGHT CITY NOODLES
+
+Transaction ID: DDC16E26
+Date: 12/03/2026 08:51 PM
+Restaurants: 1
+Total Items: 1
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+NIGHT CITY NOODLES
+----------------------------------------
+1 x Blackwall Inferno
+   Protein:
+     - Roasted Beef
+   Heat Level:
+     - Blackwall (Extra Hot)
+   Extra Toppings:
+     - Extra Protein (+$4.00 each)
+     - Extra Noodles (+$2.00 each)
+     - Marinated Egg (+$1.50 each)
+   Unit Price: $24.99
+   Subtotal:   $24.99
+
+Restaurant Subtotal: $24.99
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+Night City Noodles: $24.99
+----------------------------------------
+ORDER TOTAL: $24.99
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

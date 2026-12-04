@@ -1,0 +1,37 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 566DC4F1
+Date: 12/03/2026 06:36 PM
+Restaurants: 1
+Total Items: 1
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+1 x Honey Bottle
+   Ice Level:
+     - Regular Ice
+   Sweetness:
+     - Regular Honey
+   Unit Price: $3.99
+   Subtotal:   $3.99
+
+Restaurant Subtotal: $3.99
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $3.99
+----------------------------------------
+ORDER TOTAL: $3.99
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

@@ -1,0 +1,37 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 2E2F3CF6
+Date: 12/03/2026 07:33 PM
+Restaurants: 1
+Total Items: 1
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+1 x Blaze-Grilled Chicken
+   Heat Level:
+     - Medium
+   Extras:
+     - Extra Blaze Glaze (+$1.00 each)
+   Unit Price: $15.99
+   Subtotal:   $15.99
+
+Restaurant Subtotal: $15.99
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $15.99
+----------------------------------------
+ORDER TOTAL: $15.99
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

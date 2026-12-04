@@ -1,0 +1,24 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 6A89C9DF
+Date: 12/03/2026 02:45 PM
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+1 x Blaze-Grilled Chicken
+   Heat Level:
+     - Medium
+   Unit Price: $14.99
+   Subtotal:   $14.99
+
+----------------------------------------
+ORDER TOTAL: $14.99
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

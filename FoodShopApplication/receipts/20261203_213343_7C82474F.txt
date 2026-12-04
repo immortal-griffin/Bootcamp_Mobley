@@ -1,0 +1,95 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+CHECKPOINT FOOD HALL
+
+Transaction ID: 7C82474F
+Date: 12/03/2026 09:33 PM
+Restaurants: 3
+Total Items: 7
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+1 x Netherite Steak
+   Doneness:
+     - Medium Rare
+   Extras:
+     - Extra Garlic Butter (+$1.00 each)
+   Unit Price: $20.99
+   Subtotal:   $20.99
+
+1 x Water Bottle
+   Unit Price: $1.49
+   Subtotal:   $1.49
+
+Restaurant Subtotal: $22.48
+----------------------------------------
+
+NIGHT CITY NOODLES
+----------------------------------------
+1 x DM's Edgerunner Noodles
+   Protein:
+     - Roasted Beef (+$2.00 each)
+   Sauce:
+     - Signature Teriyaki
+   Extras:
+     - Fried Egg (+$1.50 each)
+   Unit Price: $17.99
+   Subtotal:   $17.99
+
+1 x Water Bottle
+   Unit Price: $1.49
+   Subtotal:   $1.49
+
+Restaurant Subtotal: $19.48
+----------------------------------------
+
+ATOMIC BITES
+----------------------------------------
+1 x The Vault Dweller's Burger
+   Protein:
+     - Cram
+   Bun:
+     - Wasteland Pretzel (+$1.00 each)
+   Cheese:
+     - Meltdown Jack
+   Wasteland toppings:
+     - Pickled Pre-War Cucumbers
+     - Scorched Onions
+   Signature sauces:
+     - Vault-Tec Yellow
+     - Purified Mayo
+     - Nuka-Cola BBQ
+   S.P.E.C.I.A.L. upgrades:
+     - Endurance - Radstag Bacon (+$2.00 each)
+     - Intelligence - Deathclaw Egg (+$1.50 each)
+   Unit Price: $15.49
+   Subtotal:   $15.49
+
+1 x Nuka-Cola Quantum
+   Unit Price: $5.49
+   Subtotal:   $5.49
+
+1 x Purified Water
+   Unit Price: $1.49
+   Subtotal:   $1.49
+
+Restaurant Subtotal: $22.47
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $22.48
+Night City Noodles: $19.48
+Atomic Bites: $22.47
+----------------------------------------
+ORDER TOTAL: $64.43
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

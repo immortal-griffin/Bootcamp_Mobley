@@ -1,0 +1,53 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 944CD497
+Date: 12/03/2026 06:17 PM
+Restaurants: 1
+Total Items: 6
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+2 x Netherite Steak
+   Doneness:
+     - Medium Rare
+   Extras:
+     - Extra Garlic Butter (+$1.00 each)
+   Unit Price: $20.99
+   Subtotal:   $41.98
+
+1 x Crispy Creeper Cubes
+   Unit Price: $4.99
+   Subtotal:   $4.99
+
+1 x Enchanted Golden Apple Pie
+   Unit Price: $8.49
+   Subtotal:   $8.49
+
+2 x Potion of Resistance
+   Ice Level:
+     - Regular Ice
+   Sweetness:
+     - Regular Sweetness
+   Unit Price: $4.99
+   Subtotal:   $9.98
+
+Restaurant Subtotal: $65.44
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $65.44
+----------------------------------------
+ORDER TOTAL: $65.44
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

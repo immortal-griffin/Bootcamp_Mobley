@@ -1,0 +1,67 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+CHECKPOINT FOOD HALL
+
+Transaction ID: ED2F6036
+Date: 12/03/2026 07:27 PM
+Restaurants: 2
+Total Items: 5
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+1 x Netherite Steak
+   Doneness:
+     - Medium Rare
+   Extras:
+     - Extra Garlic Butter (+$1.00 each)
+   Unit Price: $20.99
+   Subtotal:   $20.99
+
+1 x Water Bottle
+   Unit Price: $1.49
+   Subtotal:   $1.49
+
+Restaurant Subtotal: $22.48
+----------------------------------------
+
+NIGHT CITY NOODLES
+----------------------------------------
+1 x DM's Edgerunner Noodles
+   Sauce:
+     - Signature Teriyaki
+   Extras:
+     - Fried Egg (+$1.50 each)
+   Protein:
+     - Roasted Beef (+$2.00 each)
+   Unit Price: $17.99
+   Subtotal:   $17.99
+
+1 x Cyberpsycho Lava Cake
+   Salted Caramel:
+     - Regular Caramel
+   Unit Price: $8.49
+   Subtotal:   $8.49
+
+1 x Water Bottle
+   Unit Price: $1.49
+   Subtotal:   $1.49
+
+Restaurant Subtotal: $27.97
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $22.48
+Night City Noodles: $27.97
+----------------------------------------
+ORDER TOTAL: $50.45
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

@@ -1,0 +1,60 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+ATOMIC BITES
+
+Transaction ID: C70C1DA0
+Date: 12/03/2026 09:27 PM
+Restaurants: 1
+Total Items: 3
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+ATOMIC BITES
+----------------------------------------
+1 x The Vault Dweller's Burger
+   Protein:
+     - Deathclaw Patty (+$2.00 each)
+   Bun:
+     - Vault-Baked Brioche
+   Cheese:
+     - Irradiated Cheddar
+   Wasteland toppings:
+     - Vault-Grown Greens
+     - Tato Slices
+     - Scorched Onions
+   Signature sauces:
+     - Bunker Sauce
+     - Nuka-Cola BBQ
+     - Rad Sauce
+   S.P.E.C.I.A.L. upgrades:
+     - Charisma - Extra Cheddar (+$1.00 each)
+     - Intelligence - Deathclaw Egg (+$1.50 each)
+   Unit Price: $15.49
+   Subtotal:   $15.49
+
+1 x Fusion Core Fries
+   Core Output:
+     - 50% Charge: Regular Cheese
+   Unit Price: $5.99
+   Subtotal:   $5.99
+
+1 x Nuka-Cola Quantum
+   Unit Price: $5.49
+   Subtotal:   $5.49
+
+Restaurant Subtotal: $26.97
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+Atomic Bites: $26.97
+----------------------------------------
+ORDER TOTAL: $26.97
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================

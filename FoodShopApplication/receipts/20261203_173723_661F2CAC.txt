@@ -1,0 +1,49 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+THE CRAFTING TABLE
+
+Transaction ID: 661F2CAC
+Date: 12/03/2026 05:37 PM
+Restaurants: 1
+Total Items: 3
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+1 x Blaze-Grilled Chicken
+   Heat Level:
+     - Medium
+   Extras:
+     - Extra Blaze Glaze (+$1.00 each)
+   Unit Price: $15.99
+   Subtotal:   $15.99
+
+1 x Crispy Creeper Cubes
+   Unit Price: $4.99
+   Subtotal:   $4.99
+
+1 x Potion of Resistance
+   Ice Level:
+     - Regular Ice
+   Sweetness:
+     - Regular Sweetness
+   Unit Price: $4.99
+   Subtotal:   $4.99
+
+Restaurant Subtotal: $25.97
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $25.97
+----------------------------------------
+ORDER TOTAL: $25.97
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================
