@@ -46,6 +46,10 @@ public class CheckpointGUI {
                     "atomic_bites_menu.json"
             );
 
+            registerMenu(menus,
+                    "poke_pantry_menu.json"
+            );
+
             CheckpointFrame frame =
                     new CheckpointFrame(menus);
 

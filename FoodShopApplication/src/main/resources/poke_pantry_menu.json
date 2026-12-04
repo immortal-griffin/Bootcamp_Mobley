@@ -1,0 +1,1644 @@
+{
+  "schemaVersion": 1,
+  "restaurant": {
+    "id": "poke_pantry",
+    "name": "Poké Pantry",
+    "currency": "USD"
+  },
+  "menuItems": [
+    {
+      "id": "champions_bento",
+      "name": "Champion's Bento",
+      "description": "Japanese-style hamburger steak, seasoned rice, vegetables, tamagoyaki and savory teriyaki glaze.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 17.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "champions_protein",
+          "name": "Champion's Protein",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "japanese_hamburger_steak",
+              "name": "Japanese Hamburger Steak",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "teriyaki_chicken",
+              "name": "Teriyaki Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "grilled_salmon",
+              "name": "Grilled Salmon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "regional_sauce",
+          "name": "Regional Sauce",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "kanto_teriyaki",
+              "name": "Kanto Teriyaki",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "johto_sesame",
+              "name": "Johto Sesame",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "hoenn_sweet_chili",
+              "name": "Hoenn Sweet Chili",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sinnoh_garlic_soy",
+              "name": "Sinnoh Garlic Soy",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "league_upgrades",
+          "name": "League Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_protein",
+              "name": "Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "poke_ball_rice",
+              "name": "Poké Ball Rice",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "tamagoyaki",
+              "name": "Tamagoyaki",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_vegetables",
+              "name": "Extra Vegetables",
+              "priceAdjustment": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galarian_curry",
+      "name": "Galarian Curry",
+      "description": "Rich aromatic curry with tender chicken, potatoes, carrots and fluffy steamed rice.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 14.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "main_ingredient",
+          "name": "Main Ingredient",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "chicken",
+              "name": "Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "beef",
+              "name": "Beef",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "sausage",
+              "name": "Sausage",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "garden_vegetables",
+              "name": "Garden Vegetables",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "berry_flavor_profile",
+          "name": "Berry Flavor Profile",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "spicy",
+              "name": "Spicy",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "dry",
+              "name": "Dry",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet",
+              "name": "Sweet",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "bitter",
+              "name": "Bitter",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sour",
+              "name": "Sour",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "balanced",
+              "name": "Balanced",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "fire_intensity",
+          "name": "Fire Intensity",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "mild",
+              "name": "Mild",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "hot",
+              "name": "Hot",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_hot",
+              "name": "Extra Hot",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "curry_class_upgrades",
+          "name": "Curry Class Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_rice",
+              "name": "Extra Rice",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_protein",
+              "name": "Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "extra_vegetables",
+              "name": "Extra Vegetables",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "melted_cheese",
+              "name": "Melted Cheese",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "fried_egg",
+              "name": "Fried Egg",
+              "priceAdjustment": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pikachu_omurice",
+      "name": "Pikachu Omurice",
+      "description": "Savory fried rice wrapped in a fluffy golden omelette with Pikachu-inspired decoration.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 13.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "electric_charge",
+          "name": "Electric Charge",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "classic_ketchup_rice",
+              "name": "Classic Ketchup Rice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "garlic_fried_rice",
+              "name": "Garlic Fried Rice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "teriyaki_rice",
+              "name": "Teriyaki Rice",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "thunder_topping",
+          "name": "Thunder Topping",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "tato_style_tomato_ketchup",
+              "name": "Tato-style Tomato Ketchup",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "creamy_cheese_sauce",
+              "name": "Creamy Cheese Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "teriyaki_glaze",
+              "name": "Teriyaki Glaze",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "power_upgrades",
+          "name": "Power Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_omelette",
+              "name": "Extra Omelette",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "grilled_chicken",
+              "name": "Grilled Chicken",
+              "priceAdjustment": 3.0
+            },
+            {
+              "id": "cheddar",
+              "name": "Cheddar",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "extra_rice",
+              "name": "Extra Rice",
+              "priceAdjustment": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magikarp_teriyaki_bowl",
+      "name": "Magikarp Teriyaki Bowl",
+      "description": "Glazed salmon, seasoned rice, crisp vegetables and toasted sesame.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 16.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "water_type_glaze",
+          "name": "Water-Type Glaze",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "classic_teriyaki",
+              "name": "Classic Teriyaki",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "honey_soy",
+              "name": "Honey Soy",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "spicy_sesame",
+              "name": "Spicy Sesame",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "lemon_garlic",
+              "name": "Lemon Garlic",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "rice_selection",
+          "name": "Rice Selection",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "steamed_rice",
+              "name": "Steamed Rice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "seasoned_rice",
+              "name": "Seasoned Rice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "brown_rice",
+              "name": "Brown Rice",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "gyarados_upgrades",
+          "name": "Gyarados Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_salmon",
+              "name": "Extra Salmon",
+              "priceAdjustment": 5.0
+            },
+            {
+              "id": "extra_rice",
+              "name": "Extra Rice",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "avocado",
+              "name": "Avocado",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "edamame",
+              "name": "Edamame",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "extra_glaze",
+              "name": "Extra Glaze",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paldean_picnic_sandwich",
+      "name": "Paldean Picnic Sandwich",
+      "description": "Build your own picnic sandwich with regional breads, proteins, fillings, berry condiments and Meal Power upgrades.",
+      "itemType": "MAIN_ITEM",
+      "menuCategory": "MAIN",
+      "basePrice": 10.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "picnic_bread",
+          "name": "Picnic Bread",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "paldean_baguette",
+              "name": "Paldean Baguette",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "kalos_croissant",
+              "name": "Kalos Croissant",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "galarian_sourdough",
+              "name": "Galarian Sourdough",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "garden_wrap",
+              "name": "Garden Wrap",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "main_ingredient",
+          "name": "Main Ingredient",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "picnic_ham",
+              "name": "Picnic Ham",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "smoked_fillet",
+              "name": "Smoked Fillet",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "grilled_chicken",
+              "name": "Grilled Chicken",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "hamburger_patty",
+              "name": "Hamburger Patty",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "cheese_selection",
+          "name": "Cheese Selection",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "moomoo_cheddar",
+              "name": "Moomoo Cheddar",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "kalos_brie",
+              "name": "Kalos Brie",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "johto_swiss",
+              "name": "Johto Swiss",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "cream_cheese",
+              "name": "Cream Cheese",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_cheese",
+              "name": "No Cheese",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "picnic_fillings",
+          "name": "Picnic Fillings",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "lettuce",
+              "name": "Lettuce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "tomato",
+              "name": "Tomato",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "cucumber",
+              "name": "Cucumber",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "red_onion",
+              "name": "Red Onion",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "bell_pepper",
+              "name": "Bell Pepper",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_apple",
+              "name": "Sweet Apple",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pickles",
+              "name": "Pickles",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "berry_condiments",
+          "name": "Berry Condiments",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "classic_mayonnaise",
+              "name": "Classic Mayonnaise",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pecha_honey_mustard",
+              "name": "Pecha Honey Mustard",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "cheri_chili_sauce",
+              "name": "Cheri Chili Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sitrus_citrus_dressing",
+              "name": "Sitrus Citrus Dressing",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_teriyaki",
+              "name": "Sweet Teriyaki",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "bitter_herb_pesto",
+              "name": "Bitter Herb Pesto",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "meal_power_upgrades",
+          "name": "Meal Power Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "encounter_power_extra_protein",
+              "name": "Encounter Power - Extra Protein",
+              "priceAdjustment": 4.0
+            },
+            {
+              "id": "egg_power_fried_egg",
+              "name": "Egg Power - Fried Egg",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "humungo_power_extra_cheese",
+              "name": "Humungo Power - Extra Cheese",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "item_drop_power_crispy_bacon",
+              "name": "Item Drop Power - Crispy Bacon",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "catching_power_avocado",
+              "name": "Catching Power - Avocado",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "sparkling_power_premium_herb_blend",
+              "name": "Sparkling Power - Premium Herb Blend",
+              "priceAdjustment": 1.75
+            },
+            {
+              "id": "title_power_grilled_mushrooms",
+              "name": "Title Power - Grilled Mushrooms",
+              "priceAdjustment": 1.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poke_ball_onigiri",
+      "name": "Poké Ball Onigiri",
+      "description": "Three Poké Ball-inspired rice balls with customizable savory fillings.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 5.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "poke_ball_collection",
+          "name": "Poké Ball Collection",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "standard_poke_ball_salmon",
+              "name": "Standard Poké Ball (Salmon)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "great_ball_teriyaki_chicken",
+              "name": "Great Ball (Teriyaki Chicken)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "ultra_ball_spicy_tuna",
+              "name": "Ultra Ball (Spicy Tuna)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "premier_ball_vegetables",
+              "name": "Premier Ball (Vegetables)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mixed_collection",
+              "name": "Mixed Collection",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "capture_extras",
+          "name": "Capture Extras",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_onigiri",
+              "name": "Extra Onigiri",
+              "priceAdjustment": 1.75
+            },
+            {
+              "id": "extra_seaweed",
+              "name": "Extra Seaweed",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "sesame_seasoning",
+              "name": "Sesame Seasoning",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swift_star_bites",
+      "name": "Swift Star Bites",
+      "description": "Crispy golden star-shaped potato bites served with dipping sauce.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "move_enhancement",
+          "name": "Move Enhancement",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "classic_sea_salt",
+              "name": "Classic Sea Salt",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "cheddar_dust",
+              "name": "Cheddar Dust",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "garlic_herb",
+              "name": "Garlic Herb",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "cheri_chili",
+              "name": "Cheri Chili",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "dipping_technique",
+          "name": "Dipping Technique",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "ketchup",
+              "name": "Ketchup",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "moomoo_ranch",
+              "name": "Moomoo Ranch",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "honey_mustard",
+              "name": "Honey Mustard",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "spicy_mayo",
+              "name": "Spicy Mayo",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_dip",
+              "name": "No Dip",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "star_power",
+          "name": "Star Power",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_stars",
+              "name": "Extra Stars",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "extra_dip_moomoo_ranch_if_no_dip_selected",
+              "name": "Extra Dip (Moomoo Ranch if No Dip selected)",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bulbasaur_garden_tempura",
+      "name": "Bulbasaur Garden Tempura",
+      "description": "Lightly battered seasonal vegetables with refreshing herb dipping sauce.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 6.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "garden_harvest",
+          "name": "Garden Harvest",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "mixed_vegetables",
+              "name": "Mixed Vegetables",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_potato",
+              "name": "Sweet Potato",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "broccoli",
+              "name": "Broccoli",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mushrooms",
+              "name": "Mushrooms",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "grass_type_dip",
+          "name": "Grass-Type Dip",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "herb_sauce",
+              "name": "Herb Sauce",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sesame_soy",
+              "name": "Sesame Soy",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_chili",
+              "name": "Sweet Chili",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_dip",
+              "name": "No Dip",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "growth_upgrades",
+          "name": "Growth Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_vegetables",
+              "name": "Extra Vegetables",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "crispy_tofu",
+              "name": "Crispy Tofu",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "extra_dip_moomoo_ranch_if_no_dip_selected",
+              "name": "Extra Dip (Moomoo Ranch if No Dip selected)",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charmander_flame_bites",
+      "name": "Charmander Flame Bites",
+      "description": "Crispy chicken bites tossed in a sweet and spicy glaze with customizable heat.",
+      "itemType": "SIDE_ITEM",
+      "menuCategory": "SIDE",
+      "basePrice": 6.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "fire_type_move",
+          "name": "Fire-Type Move",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "ember_mild",
+              "name": "Ember (Mild)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "flamethrower_medium",
+              "name": "Flamethrower (Medium)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "fire_blast_hot",
+              "name": "Fire Blast (Hot)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "blast_burn_extra_hot",
+              "name": "Blast Burn (Extra Hot)",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "cooling_dip",
+          "name": "Cooling Dip",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "moomoo_ranch",
+              "name": "Moomoo Ranch",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "honey_mustard",
+              "name": "Honey Mustard",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_chili",
+              "name": "Sweet Chili",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_dip",
+              "name": "No Dip",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "evolution_upgrades",
+          "name": "Evolution Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_flame_bites",
+              "name": "Extra Flame Bites",
+              "priceAdjustment": 3.0
+            },
+            {
+              "id": "extra_glaze",
+              "name": "Extra Glaze",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "sesame_crunch",
+              "name": "Sesame Crunch",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "extra_dip_moomoo_ranch_if_no_dip_selected",
+              "name": "Extra Dip (Moomoo Ranch if No Dip selected)",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sinnoh_poffin_collection",
+      "name": "Sinnoh Poffin Collection",
+      "description": "An assortment of soft berry-filled pastries inspired by five Poffin flavor categories.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 7.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "poffin_flavor",
+          "name": "Poffin Flavor",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "spicy_cheri_berry_cinnamon_apple",
+              "name": "Spicy - Cheri Berry (Cinnamon Apple)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "dry_chesto_berry_blueberry",
+              "name": "Dry - Chesto Berry (Blueberry)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sweet_pecha_berry_strawberry_peach",
+              "name": "Sweet - Pecha Berry (Strawberry Peach)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "bitter_rawst_berry_matcha",
+              "name": "Bitter - Rawst Berry (Matcha)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sour_aspear_berry_lemon",
+              "name": "Sour - Aspear Berry (Lemon)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mixed_collection_all_five_flavors",
+              "name": "Mixed Collection (All Five Flavors)",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "contest_enhancements",
+          "name": "Contest Enhancements",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_poffin",
+              "name": "Extra Poffin",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "berry_glaze",
+              "name": "Berry Glaze",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "sugar_crystals",
+              "name": "Sugar Crystals",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "whipped_cream",
+              "name": "Whipped Cream",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alcremies_sweet_dream",
+      "name": "Alcremie's Sweet Dream",
+      "description": "Delicate vanilla sponge cake with whipped cream, fresh berries and customizable decorative toppings.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 8.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "cream_form",
+          "name": "Cream Form",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "vanilla_cream",
+              "name": "Vanilla Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "ruby_cream",
+              "name": "Ruby Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "matcha_cream",
+              "name": "Matcha Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "mint_cream",
+              "name": "Mint Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "lemon_cream",
+              "name": "Lemon Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "rainbow_swirl",
+              "name": "Rainbow Swirl",
+              "priceAdjustment": 1.0
+            }
+          ]
+        },
+        {
+          "id": "sweet_decoration",
+          "name": "Sweet Decoration",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "strawberry_sweet",
+              "name": "Strawberry Sweet",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "berry_sweet",
+              "name": "Berry Sweet",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "heart_sweet",
+              "name": "Heart Sweet",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "star_sweet",
+              "name": "Star Sweet",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "flower_sweet",
+              "name": "Flower Sweet",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "ribbon_sweet",
+              "name": "Ribbon Sweet",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "gigantamax_upgrades",
+          "name": "Gigantamax Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_cake_slice",
+              "name": "Extra Cake Slice",
+              "priceAdjustment": 3.0
+            },
+            {
+              "id": "fresh_berries_strawberry",
+              "name": "Fresh Berries (Strawberry)",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_whipped_cream",
+              "name": "Extra Whipped Cream",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "chocolate_drizzle",
+              "name": "Chocolate Drizzle",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snorlax_pancake_stack",
+      "name": "Snorlax Pancake Stack",
+      "description": "An enormous stack of fluffy soufflé pancakes with butter, maple syrup and optional sweet extras.",
+      "itemType": "DESSERT",
+      "menuCategory": "DESSERT",
+      "basePrice": 9.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "sleepy_syrup",
+          "name": "Sleepy Syrup",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "maple",
+              "name": "Maple",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "pecha_strawberry",
+              "name": "Pecha Strawberry",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "chocolate",
+              "name": "Chocolate",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "honey",
+              "name": "Honey",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "restful_topping",
+          "name": "Restful Topping",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "butter",
+              "name": "Butter",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "whipped_cream",
+              "name": "Whipped Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "fresh_berries",
+              "name": "Fresh Berries",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "no_topping",
+              "name": "No Topping",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "gigantamax_upgrades",
+          "name": "Gigantamax Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_pancake",
+              "name": "Extra Pancake",
+              "priceAdjustment": 2.0
+            },
+            {
+              "id": "vanilla_ice_cream",
+              "name": "Vanilla Ice Cream",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "extra_berries_strawberry",
+              "name": "Extra Berries (Strawberry)",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "chocolate_chips",
+              "name": "Chocolate Chips",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "extra_syrup",
+              "name": "Extra Syrup",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oran_berry_refresher",
+      "name": "Oran Berry Refresher",
+      "description": "Sparkling blue raspberry lemonade inspired by the restorative Oran Berry.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.99,
+      "available": true,
+      "customizations": [
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "no_ice",
+              "name": "No Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular_ice",
+              "name": "Regular Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_ice",
+              "name": "Extra Ice",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "berry_boosts",
+          "name": "Berry Boosts",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_blue_raspberry_syrup",
+              "name": "Extra Blue Raspberry Syrup",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "sitrus_lemon",
+              "name": "Sitrus Lemon",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "fresh_mint",
+              "name": "Fresh Mint",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pecha_berry_tea",
+      "name": "Pecha Berry Tea",
+      "description": "Refreshing peach and strawberry iced tea with customizable sweetness.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 4.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "tea_base",
+          "name": "Tea Base",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "black_tea",
+              "name": "Black Tea",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "green_tea",
+              "name": "Green Tea",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "herbal_tea",
+              "name": "Herbal Tea",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "ice_level",
+          "name": "Ice Level",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "no_ice",
+              "name": "No Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light_ice",
+              "name": "Light Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular_ice",
+              "name": "Regular Ice",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra_ice",
+              "name": "Extra Ice",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "sweetness",
+          "name": "Sweetness",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "unsweetened",
+              "name": "Unsweetened",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "light",
+              "name": "Light",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "regular",
+              "name": "Regular",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "extra",
+              "name": "Extra",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "berry_infusions",
+          "name": "Berry Infusions",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "extra_peach",
+              "name": "Extra Peach",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "strawberry_syrup",
+              "name": "Strawberry Syrup",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "honey",
+              "name": "Honey",
+              "priceAdjustment": 0.5
+            },
+            {
+              "id": "fresh_lemon",
+              "name": "Fresh Lemon",
+              "priceAdjustment": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moomoo_milk",
+      "name": "Moomoo Milk",
+      "description": "Rich chilled whole milk served in a collectible farm-inspired bottle.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 3.99,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "eeveelution_shake",
+      "name": "Eeveelution Shake",
+      "description": "A customizable milkshake featuring nine flavors inspired by Eevee and its eight evolutions.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 6.49,
+      "available": true,
+      "customizations": [
+        {
+          "id": "evolution_selection",
+          "name": "Evolution Selection",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "eevee_classic_vanilla",
+              "name": "Eevee - Classic Vanilla",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "vaporeon_blue_raspberry",
+              "name": "Vaporeon - Blue Raspberry",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "jolteon_lemon_cream",
+              "name": "Jolteon - Lemon Cream",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "flareon_strawberry_mango",
+              "name": "Flareon - Strawberry Mango",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "espeon_lavender_blueberry",
+              "name": "Espeon - Lavender Blueberry",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "umbreon_dark_chocolate",
+              "name": "Umbreon - Dark Chocolate",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "leafeon_matcha",
+              "name": "Leafeon - Matcha",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "glaceon_mint_vanilla",
+              "name": "Glaceon - Mint Vanilla",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "sylveon_strawberry_cotton_candy",
+              "name": "Sylveon - Strawberry Cotton Candy",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "shake_consistency",
+          "name": "Shake Consistency",
+          "required": true,
+          "selectionMode": "SINGLE",
+          "choices": [
+            {
+              "id": "quick_attack_thin",
+              "name": "Quick Attack (Thin)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "balanced_regular",
+              "name": "Balanced (Regular)",
+              "priceAdjustment": 0.0
+            },
+            {
+              "id": "ice_beam_extra_thick",
+              "name": "Ice Beam (Extra Thick)",
+              "priceAdjustment": 0.0
+            }
+          ]
+        },
+        {
+          "id": "held_item_upgrades",
+          "name": "Held Item Upgrades",
+          "required": false,
+          "selectionMode": "MULTIPLE",
+          "choices": [
+            {
+              "id": "sweet_heart_whipped_cream",
+              "name": "Sweet Heart - Whipped Cream",
+              "priceAdjustment": 0.75
+            },
+            {
+              "id": "rare_candy_candy_pieces",
+              "name": "Rare Candy - Candy Pieces",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "big_malasada_pastry_crumbles",
+              "name": "Big Malasada - Pastry Crumbles",
+              "priceAdjustment": 1.0
+            },
+            {
+              "id": "berry_mix_fruit_topping_strawberry",
+              "name": "Berry Mix - Fruit Topping (Strawberry)",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "max_potion_extra_ice_cream",
+              "name": "Max Potion - Extra Ice Cream",
+              "priceAdjustment": 1.5
+            },
+            {
+              "id": "star_sweet_decorative_sugar_stars",
+              "name": "Star Sweet - Decorative Sugar Stars",
+              "priceAdjustment": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poke_mart_lemonade",
+      "name": "Poké Mart Lemonade",
+      "description": "Classic sweet and tangy lemonade inspired by Trainer vending machine refreshments.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 3.49,
+      "available": true,
+      "customizations": []
+    },
+    {
+      "id": "fresh_water",
+      "name": "Fresh Water",
+      "description": "Chilled bottled water for Trainers on the move.",
+      "itemType": "DRINK",
+      "menuCategory": "DRINK",
+      "basePrice": 1.49,
+      "available": true,
+      "customizations": []
+    }
+  ]
+}

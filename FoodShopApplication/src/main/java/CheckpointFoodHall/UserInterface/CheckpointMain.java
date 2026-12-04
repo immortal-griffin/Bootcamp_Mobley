@@ -19,6 +19,8 @@ public class CheckpointMain {
 
         registerMenu(menus, "atomic_bites_menu.json");
 
+        registerMenu(menus, "poke_pantry_menu.json");
+
         ConsoleUI consoleUI = new ConsoleUI(menus);
 
         consoleUI.start();
