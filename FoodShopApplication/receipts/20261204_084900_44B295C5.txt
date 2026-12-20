@@ -1,0 +1,87 @@
+
+========================================
+              CHECKPOINT
+    Refuel for your next adventure.
+========================================
+CHECKPOINT FOOD HALL
+
+Transaction ID: 44B295C5
+Date: 12/04/2026 08:49 AM
+Restaurants: 3
+Total Items: 4
+----------------------------------------
+YOUR LOADOUT
+----------------------------------------
+
+THE CRAFTING TABLE
+----------------------------------------
+1 x Blaze-Grilled Chicken
+   Heat Level:
+     - Medium
+   Extras:
+     - Extra Blaze Glaze (+$1.00 each)
+   Unit Price: $15.99
+   Subtotal:   $15.99
+
+Restaurant Subtotal: $15.99
+----------------------------------------
+
+NIGHT CITY NOODLES
+----------------------------------------
+1 x DM's Edgerunner Noodles
+   Protein:
+     - Roasted Beef (+$2.00 each)
+   Sauce:
+     - Signature Teriyaki
+   Extras:
+     - Fried Egg (+$1.50 each)
+   Unit Price: $17.99
+   Subtotal:   $17.99
+
+Restaurant Subtotal: $17.99
+----------------------------------------
+
+ATOMIC BITES
+----------------------------------------
+1 x The Vault Dweller's Burger
+   Protein:
+     - Cram
+   Bun:
+     - Mutfruit Leaf Wrap
+   Cheese:
+     - Vault-Aged Swiss
+   Wasteland toppings:
+     - Vault-Grown Greens
+     - Tato Slices
+     - Pickled Pre-War Cucumbers
+     - Rad Onions
+     - Scorched Onions
+     - Blast Zone Peppers
+     - Shredded Mutfruit
+   Signature sauces:
+     - Tato Ketchup
+     - Purified Mayo
+   S.P.E.C.I.A.L. upgrades:
+     - Perception - Onion Rings (+$1.50 each)
+     - Agility - Glowing Fungus (+$1.25 each)
+   Unit Price: $13.74
+   Subtotal:   $13.74
+
+1 x Nuka-Cola Quantum
+   Unit Price: $5.49
+   Subtotal:   $5.49
+
+Restaurant Subtotal: $19.23
+----------------------------------------
+
+ORDER SUMMARY
+----------------------------------------
+The Crafting Table: $15.99
+Night City Noodles: $17.99
+Atomic Bites: $19.23
+----------------------------------------
+ORDER TOTAL: $53.21
+========================================
+         TRANSACTION COMPLETE
+    Thank you for visiting Checkpoint!
+========================================
